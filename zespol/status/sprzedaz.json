@@ -1,9 +1,9 @@
 {
  "id": "sprzedaz",
  "stan": "pracuje",
- "zadanie": "Maszyny: oferta, pakiety, obiekcje, szablony odpowiedzi",
+ "zadanie": "Koparka: nowa cena 289 975 netto – ogłoszenie + oferta maszyn",
  "postep": null,
- "aktualizacja": "2026-11-25T15:18+01:00",
+ "aktualizacja": "2026-11-29T00:20+01:00",
  "makieta": false,
  "prosby": [
   {
@@ -18,6 +18,11 @@
   }
  ],
  "dziennik": [
+  {
+   "czas": "2026-11-29T00:20+01:00",
+   "stan": "pracuje",
+   "tekst": "Koparka: nowa cena 289 975 netto – ogłoszenie + oferta maszyn"
+  },
   {
    "czas": "2026-11-25T15:18+01:00",
    "stan": "pracuje",
