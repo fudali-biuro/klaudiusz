@@ -126,3 +126,7 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
 32. **Każdy post na Instagramie = od razu relacja (story) o TEJ SAMEJ godzinie** (nie +30 min). Relacja 9:16 z tym samym produktem,
     naklejka z linkiem do produktu. Ola robi parę post + relacja w jednym kroku (szkice → akceptacja Pablo → Buffer).
 - Ikony bez podpisu (np. hamburger) zawsze podpisać słowem – nie każdy wie, co znaczą (Pablo 28.11).
+
+## 28.11.2026 – nowa cena koparko-ładowarki
+33. **Shanmon Fuji 388 = 289 975 zł netto (356 669 zł brutto)** – zmiana Pablo 28.11 (strona już poprawiona). Cena 250 000 zł jest nieaktualna:
+    nie używać w żadnym nowym poście, ogłoszeniu ani reklamie. Poprawki starych materiałów: `marketing/kampanie/koparka/zmiana-ceny-2026-11-28.md`.

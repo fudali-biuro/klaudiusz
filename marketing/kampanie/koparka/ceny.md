@@ -1,3 +1,5 @@
+> **🆕 NOWA CENA (Pablo, 28.11.2026): 289 975 zł netto = 356 669 zł brutto.** Wszystko poniżej z 250 000 zł jest NIEAKTUALNE (historia).
+>
 # 🚜 Koparko-ładowarka Shanmon Fuji 388 – ogłoszenie i weryfikacja ceny (Marek, 06.11.2026)
 
 > **DECYZJA PABLO (06.11.2026): cena zostaje 250 000 zł netto (307 500 zł brutto). „Stage V” jest dozwolone – Pablo ma dokument potwierdzający (wg Klaudiusza; dokumentu nie widziałem, zachować go do pokazania kupcowi). Rekomendacja 235 000 netto z pkt 7c NIE obowiązuje; punkt 7d.4 (Stage V) wyjaśniony. Jak bronić ceny: pkt 9.**

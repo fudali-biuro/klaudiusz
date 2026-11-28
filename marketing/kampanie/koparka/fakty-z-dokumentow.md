@@ -3,6 +3,9 @@
 Dokumenty: umowa zakupu (NIE trzymamy jej w archiwum – zawiera cenę zakupu i dane bankowe; nigdy nie podajemy klientom ceny zakupu),
 instrukcja `dokumenty/instrukcja-koparko-ladowarki-PL.pdf`, katalog producenta `dokumenty/katalog-shanmon-2026-03.pdf`, broszura PL `katalog/`.
 
+## 💰 Cena (Pablo 28.11.2026)
+**Shanmon Fuji 388: 289 975 zł netto (356 669 zł brutto).** Stara cena 250 000 zł netto – nieaktualna, usuwać wszędzie.
+
 ## Odpowiedzi na pytania zespołu
 | Pytanie | Odpowiedź z dokumentów |
 |---|---|
