@@ -109,14 +109,14 @@ def wrap(h):
 
 
 FAQ = [
-    ('Ile kosztuje nowa koparko-ładowarka?', 'W ogłoszeniach z listopada 2026 nowe maszyny kosztują od ok. 140 do ponad 460 tys. zł netto, zależnie od marki i klasy. Nasza Shanmon Fuji 388: 250 000 zł netto (307 500 zł brutto). <a href="/maszyny-budowlane/nowa-koparko-ladowarka-cena/">Zobacz porównanie cen</a>.'),
-    ('Koparko-ładowarka cena netto czy brutto?', 'Ceny maszyn podaje się zwykle netto (bez 23% VAT). 250 000 zł netto to 307 500 zł brutto.'),
+    ('Ile kosztuje nowa koparko-ładowarka?', 'W ogłoszeniach z listopada 2026 nowe maszyny kosztują od ok. 140 do ponad 460 tys. zł netto, zależnie od marki i klasy. Nasza Shanmon Fuji 388: 289 975 zł netto (356 669 zł brutto). <a href="/maszyny-budowlane/nowa-koparko-ladowarka-cena/">Zobacz porównanie cen</a>.'),
+    ('Koparko-ładowarka cena netto czy brutto?', 'Ceny maszyn podaje się zwykle netto (bez 23% VAT). 289 975 zł netto to 356 669 zł brutto.'),
     ('Czy chińska koparko-ładowarka jest dobra?', 'To zależy od sprzedawcy: ważne są gwarancja, serwis, części i dokumenty. U nas: gwarancja 12 mies. na silnik, skrzynię i most, całodobowa infolinia serwisowa, serwis z dojazdem w całej Polsce, pomoc w częściach. <a href="/maszyny-budowlane/chinska-koparko-ladowarka-czy-warto/">Poradnik</a>.'),
     ('Czy chińska koparko-ładowarka ma serwis w Polsce?', 'U nas tak: serwis z dojazdem w całej Polsce, całodobowa infolinia serwisowa i pomoc w częściach (płatny serwis).'),
     ('Czy FUDALI sprzedaje JCB lub CAT?', 'Nie. Sprzedajemy koparko-ładowarki Shanmon. Marki JCB, CAT i Case wymieniamy wyłącznie w porównaniach.'),
     ('Czy koparko-ładowarka jest od ręki? Gdzie można ją obejrzeć?', 'Shanmon Fuji 388: tak, 2 sztuki w Rzeszowie; oględziny i jazda próbna po telefonicznym umówieniu. Pozostałe modele – na zamówienie, zapytaj o ofertę.'),
     ('Czy koparko-ładowarkę można kupić w leasingu?', 'Tak: leasing operacyjny i finansowy dla firm, kredyty firmowe i prywatne, pomagamy w formalnościach. <a href="/maszyny-budowlane/leasing-koparko-ladowarki/">Leasing krok po kroku</a>.'),
-    ('Czy mogę odliczyć VAT?', 'Cena 250 000 zł to netto; możliwość odliczenia VAT dotyczy czynnych podatników VAT, szczegóły omów z księgowym.'),
+    ('Czy mogę odliczyć VAT?', 'Cena 289 975 zł to netto; możliwość odliczenia VAT dotyczy czynnych podatników VAT, szczegóły omów z księgowym.'),
     ('Jak głęboko kopie ta maszyna?', 'Shanmon Fuji 388: do ok. 5,5 m (4,1 m bez wysuwu ramienia teleskopowego).'),
     ('Czy koparko-ładowarka ma napęd 4x4 i jakie wyposażenie?', 'Shanmon Fuji 388: napęd 4x4 (z przełączaniem na 2WD), łyżka przednia 6w1, szybkozłącza (przód i tył), podpory H z przesuwem bocznym, sterowanie joystickami, kabina ROPS/FOPS z klimatyzacją, kamera cofania, oświetlenie LED.'),
     ('Jaka jest gwarancja i serwis?', '12 mies. na silnik, skrzynię i most; całodobowa infolinia serwisowa; płatny serwis z dojazdem w całej Polsce; filtry i narzędzia do 500 mth do ustalenia przy zakupie.'),
@@ -163,8 +163,8 @@ def product_ld():
             'description': 'Nowa koparko-ładowarka Shanmon Fuji 388, rok 2026, ok. 75 kW, napęd 4x4, ramię teleskopowe do ok. 5,5 m, łyżka 6w1, podpory H z przesuwem bocznym, joysticki, klimatyzacja. 2 sztuki od ręki w Rzeszowie, gwarancja 12 mies.',
             'brand': {'@type': 'Brand', 'name': 'Shanmon'}, 'model': 'Fuji 388', 'productionDate': '2026-07', 'itemCondition': 'https://schema.org/NewCondition', 'category': 'Koparko-ładowarki',
             'additionalProperty': [{'@type': 'PropertyValue', 'name': 'Moc silnika', 'value': 'ok. 75 kW'}, {'@type': 'PropertyValue', 'name': 'Masa robocza', 'value': '8200 kg'}, {'@type': 'PropertyValue', 'name': 'Maks. głębokość kopania', 'value': 'ok. 5,5 m'}],
-            'offers': {'@type': 'Offer', 'url': BASE + '/maszyny-budowlane/shanmon-fuji-388/', 'priceCurrency': 'PLN', 'price': '250000', 'priceValidUntil': '2027-06-30', 'availability': 'https://schema.org/InStock', 'itemCondition': 'https://schema.org/NewCondition',
-                       'seller': {'@type': 'Organization', 'name': 'FUDALI'}, 'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': '250000', 'priceCurrency': 'PLN', 'valueAddedTaxIncluded': False}}}
+            'offers': {'@type': 'Offer', 'url': BASE + '/maszyny-budowlane/shanmon-fuji-388/', 'priceCurrency': 'PLN', 'price': '289975', 'priceValidUntil': '2027-06-30', 'availability': 'https://schema.org/InStock', 'itemCondition': 'https://schema.org/NewCondition',
+                       'seller': {'@type': 'Organization', 'name': 'FUDALI'}, 'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': '289975', 'priceCurrency': 'PLN', 'valueAddedTaxIncluded': False}}}
 
 
 TILES = [('Minikoparki', 'minikoparka-1', '/maszyny-budowlane/minikoparka/', 'Nowa minikoparka, 2 szt. od ręki'), ('Ładowarki kołowe', 'ladowarki-kolowe', '/maszyny-budowlane/ladowarki-kolowe/', 'Od 2 do 7,5 t udźwigu'),
@@ -191,7 +191,7 @@ def hub_parts():
     feat = (f'<section id="oferta"><div class="w"><span class="eyebrow">Dostępna od ręki · 2 sztuki</span><h2>Shanmon Fuji 388 – nowa, 2026</h2><div class="feat"><div class="ph"><span class="tag">Od ręki · Rzeszów</span>'
             f'<img src="{UP}Shanmon-Fuji-388-na-placu-w-Rzeszowie.jpg" alt="Koparko-ładowarka Shanmon Fuji 388 na placu w Rzeszowie" loading="lazy"></div><div class="bd"><h3>Koparko-ładowarka Shanmon Fuji 388</h3>'
             + SPEC([('Stan', 'Nowa, rok 2026'), ('Dostępność', '2 sztuki od ręki'), ('Moc silnika', 'ok. 75 kW'), ('Masa robocza', '8 200 kg'), ('Napęd', '4x4'), ('Głębokość kopania', 'do ok. 5,5 m'), ('Łyżka przednia', '6w1, 2 200 mm'), ('Gwarancja', '12 miesięcy')])
-            + '<div class="price">250 000 zł netto<small>307 500 zł brutto · sprzedaż na fakturę VAT, leasing dla firm</small></div>'
+            + '<div class="price">289 975 zł netto<small>356 669 zł brutto · sprzedaż na fakturę VAT, leasing dla firm</small></div>'
               f'<div class="cta"><a class="btn b1" href="/maszyny-budowlane/shanmon-fuji-388/">Szczegóły maszyny</a><a class="btn b2" href="{TELH}">Zadzwoń: {TEL}</a></div></div></div></div></section>')
     p1 = wrap(ld(bc([('Strona główna', '/'), ('Maszyny budowlane', HUB)])) + ld(product_ld()) + hero + trust + feat + inquiry('Zapytaj o maszynę'))
     cards = ''.join(kl_card(m) for m in KL)
@@ -220,7 +220,7 @@ def fuji_parts():
            ('Shanmon-Fuji-388-%E2%80%93-ramie-teleskopowe-z-tylu.jpg', 'Shanmon Fuji 388 – ramię teleskopowe, głębokość kopania do ok. 5,5 m'), ('Shanmon-Fuji-388-%E2%80%93-widok-z-boku.jpg', 'Koparko-ładowarka Shanmon Fuji 388 – widok z boku')]
     thumbs = ''.join(f'<img src="{UP + f}" alt="{a}" class="{"on" if i == 0 else ""}" data-s="{UP + f}" loading="lazy">' for i, (f, a) in enumerate(gal))
     side = ('<aside class="side"><span class="tag in">Od ręki · Rzeszów · 2 sztuki</span><h1>Koparko-ładowarka Shanmon Fuji 388 – 2026</h1>'
-            '<div class="price">250 000 zł netto<small>307 500 zł brutto · sprzedaż na fakturę VAT, leasing dla firm</small></div>'
+            '<div class="price">289 975 zł netto<small>356 669 zł brutto · sprzedaż na fakturę VAT, leasing dla firm</small></div>'
             + SPEC([('Stan', 'Nowa, rok 2026'), ('Dostępność', '2 sztuki od ręki'), ('Moc', 'ok. 75 kW'), ('Masa', '8 200 kg'), ('Napęd', '4x4'), ('Kopanie', 'do ok. 5,5 m')])
             + f'{call}<a class="btn b2" href="#zapytanie">Zapytaj o finansowanie</a><a class="btn b2" href="#zapytanie">Umów oględziny i jazdę próbną</a></aside>')
     p1 = wrap(ld(product_ld()) + ld({'@context': 'https://schema.org', **ORG}) + ld(bc([('Strona główna', '/'), ('Maszyny budowlane', HUB), ('Koparko-ładowarka Shanmon Fuji 388', '/maszyny-budowlane/shanmon-fuji-388/')]))
@@ -408,7 +408,7 @@ PAGES = {}  # slug -> dict(title, meta, parts, form_after, form_name)
 
 def build_all():
     PAGES['hub'] = dict(id=2250, title='Maszyny budowlane – koparko-ładowarki na sprzedaż', meta='Koparko-ładowarki na sprzedaż: nowy Shanmon Fuji 388 od ręki w Rzeszowie, 12 mies. gwarancji, leasing i transport. Minikoparki, ładowarki, koparki, spycharki, ciągniki na zamówienie.', parts=hub_parts(), form_after=0, form_name='Zapytanie – maszyny budowlane', subject='maszyny budowlane', pfx='a1')
-    PAGES['fuji'] = dict(id=2253, title='Koparko-ładowarka Shanmon Fuji 388 – 2026, od ręki w Rzeszowie', meta='Nowa koparko-ładowarka Shanmon Fuji 388 (2026), ok. 75 kW, ramię do 5,5 m, łyżka 6w1. 250 000 zł netto, 2 szt. od ręki w Rzeszowie, gwarancja 12 mies., leasing.', parts=fuji_parts(), form_after=0, form_name='Zapytanie – Shanmon Fuji 388', subject='Shanmon Fuji 388', pfx='b1')
+    PAGES['fuji'] = dict(id=2253, title='Koparko-ładowarka Shanmon Fuji 388 – 2026, od ręki w Rzeszowie', meta='Nowa koparko-ładowarka Shanmon Fuji 388 (2026), ok. 75 kW, ramię do 5,5 m, łyżka 6w1. 289 975 zł netto, 2 szt. od ręki w Rzeszowie, gwarancja 12 mies., leasing.', parts=fuji_parts(), form_after=0, form_name='Zapytanie – Shanmon Fuji 388', subject='Shanmon Fuji 388', pfx='b1')
     PAGES['minikoparka'] = dict(title='Minikoparka na sprzedaż – 134 990 zł netto z dostawą', meta='Nowa minikoparka z zamkniętą kabiną, gumowymi gąsienicami i szybkozłączem. 134 990 zł netto z dostawą do klienta, 2 szt., możliwość OEM (własny kolor i logo). FUDALI.', parts=mini_parts(), form_after=0, form_name='Zapytanie – minikoparka', subject='minikoparka', pfx='c1')
     metas = {'ladowarki-kolowe': ('Ładowarki kołowe na sprzedaż – modele i parametry', 'Ładowarki kołowe 928G–978G, z wysięgnikiem teleskopowym, EV/HEV i ZLJ: parametry w tabelach, zamówienie prosto z fabryki. Zapytaj o cenę – FUDALI Rzeszów.'),
              'ladowarki-teleskopowe': ('Ładowarki teleskopowe na sprzedaż – modele i parametry', 'Ładowarki teleskopowe 3007–4018: udźwig 3–4 t, wysokość podnoszenia 7–18 m. Parametry w tabeli, zamówienie prosto z fabryki. FUDALI Rzeszów.'),
