@@ -125,3 +125,4 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
 ## 28.11.2026 – relacja IG razem z postem (Pablo: „dodawaj też na IG story posty o tej samej godz.”)
 32. **Każdy post na Instagramie = od razu relacja (story) o TEJ SAMEJ godzinie** (nie +30 min). Relacja 9:16 z tym samym produktem,
     naklejka z linkiem do produktu. Ola robi parę post + relacja w jednym kroku (szkice → akceptacja Pablo → Buffer).
+- Ikony bez podpisu (np. hamburger) zawsze podpisać słowem – nie każdy wie, co znaczą (Pablo 28.11).
