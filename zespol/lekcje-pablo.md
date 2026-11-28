@@ -121,3 +121,7 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
 - **Na razie żadnych PDF-ów do pobrania na stronie.** Czyste katalogi FUDALI (linki w `marketing/kampanie/koparka/fakty-z-dokumentow.md`) są tylko do wysyłki klientom (Marek), nie na stronę.
 - **FUDALI Home – NIE** (nie robimy tej kategorii; wpis wyżej z 26.11 nieaktualny).
 - Nagłówek maszyn **bez czarno-żółtego**; **bez Messengera** na stronie; **altany tylko jako portfolio w Realizacjach** (nie w sklepie).
+
+## 28.11.2026 – relacja IG razem z postem (Pablo: „dodawaj też na IG story posty o tej samej godz.”)
+32. **Każdy post na Instagramie = od razu relacja (story) o TEJ SAMEJ godzinie** (nie +30 min). Relacja 9:16 z tym samym produktem,
+    naklejka z linkiem do produktu. Ola robi parę post + relacja w jednym kroku (szkice → akceptacja Pablo → Buffer).

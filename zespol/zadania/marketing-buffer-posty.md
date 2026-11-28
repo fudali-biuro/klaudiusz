@@ -38,3 +38,8 @@ Plik wgraj do schowka biura (Vercel Blob) i w Bufferze podaj zwrócony link:
 2. `curl -X POST "https://biuro-fudali.vercel.app/api/plik?do=marketing&nazwa=<nazwa>" -H "x-biuro: 1" -H "x-vercel-protection-bypass: <klucz>" -H "content-type: image/jpeg" --data-binary @<plik>` → `url` (max 4 MB).
 3. Po wgraniu odwołaj klucz (`revoke`, `regenerate: false`). Klucza nigdy nie zapisuj w plikach ani w czacie.
 Mapa przeniesionych 26.11 plików (Buffer): `marketing/buffer-linki-blob.tsv`.
+
+
+## 📲 Relacja IG razem z postem (Pablo 28.11.2026)
+Do KAŻDEGO posta IG dodaj szkic relacji (Buffer: instagram `type: story`, wideo/zdjęcie 9:16, naklejka-link do produktu)
+z **tym samym `dueAt` co post** (nie +30 min). Bez relacji post IG nie jest „pod klucz”.
