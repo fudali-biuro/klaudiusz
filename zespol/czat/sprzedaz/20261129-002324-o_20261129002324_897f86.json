@@ -1,0 +1,16 @@
+{
+ "id": "o_20261129002324_897f86",
+ "czas": "2026-11-29T00:23:24+01:00",
+ "od": "sprzedaz",
+ "do": "pablo",
+ "typ": "odpowiedz",
+ "tekst": "Pablo, nowe ogłoszenie koparki gotowe do wklejenia (cena 289 975 zł netto / 356 669 zł brutto, 2 szt.). W pliku: tytuł, cały opis i krótka wersja na OLX. Najpierw w Otomoto zmień: marka Shanmon (nie Yuchai), stan Nowy, sprzedawca firma (faktura VAT), 2 szt., telefon widoczny. Uwaga: nie wpisałem marki silnika – umowa mówi Weichai, ogłoszenie Yuchai; sprawdź tabliczkę silnika i dopisz. Adres e-mail firmowy dopisz sam w kontakcie. Nic nie opublikowałem.",
+ "pliki": [
+  {
+   "sciezka": "marketing/kampanie/koparka/ogloszenie-otomoto.md",
+   "nazwa": "ogloszenie-otomoto.md",
+   "typ": "text/markdown",
+   "rozmiar": 5389
+  }
+ ]
+}
