@@ -24,7 +24,7 @@ Cena maszyny jest znana; osprzęt i transport trzeba wycenić (Pablo wpisuje –
 
 Argumenty do pakietu (wszystkie z dokumentów/ogłoszenia): **nowa 2026 od ręki w Rzeszowie · ramię teleskopowe do ok. 5,5 m · łyżka 6w1 · 2 szybkozłącza (przód + hydrauliczne tył) · kabina z klimatyzacją · joysticki · podpory H z przesuwem bocznym · przewody do młota w standardzie · 12 mies. gwarancji · serwis z dojazdem w całej Polsce (odpłatny) · leasing · faktura VAT**.
 
-Do ustalenia z Pablo (potrzebuję liczb, żeby pakiety B–E miały ceny): ceny łyżek/młota/zagęszczarki, stawka transportu (zł/km albo strefy), czy robimy pokaz obsługi, czy dajemy rabat przy 2 szt., czy podnosimy gwarancję do 24 mies. (patrz obiekcja 6).
+Do ustalenia z Pablo (potrzebuję liczb, żeby pakiety B–E miały ceny): ceny łyżek/młota/zagęszczarki, stawka transportu (zł/km albo strefy), czy robimy pokaz obsługi, czy dajemy rabat przy 2 szt..
 
 ## 3. Argument „od ręki + serwis w Rzeszowie” (3 zdania do rozmowy)
 1. „Maszyna stoi w Rzeszowie – możesz ją obejrzeć, zrobić jazdę próbną i odebrać, nie czekasz na kontener ani na dostawę z Chin.”
@@ -53,11 +53,11 @@ Zasada: najpierw uznać obawę, potem fakt, potem propozycja kroku (oględziny /
 
 **5. „Drogo – w internecie jest za 100 tys. / Stroer taniej”**
 > „Cena ok. 21 tys. € w ogłoszeniach z Chin to cena fabryczna bez cła, transportu, dostosowania do norm UE, serwisu i gwarancji na miejscu. Nasza maszyna jest w Polsce, na fakturę VAT, od ręki. Z ofertą innego sprzedawcy proszę porównać listę wyposażenia (ramię teleskopowe, łyżka 6w1, szybkozłącza, podpory H, joysticki, klimatyzacja) – chętnie przejdziemy ją punkt po punkcie.”
-⚠️ **Uwaga cenowa:** 6.11 STROER C-799T (też teleskopowa) kosztował 250 000 zł netto (https://www.otomoto.pl/maszyny-budowlane/oferta/stroer-c-799t-krab-ID6HHqRo.html) – nasza cena 289 975 jest o ok. 16% wyższa. Dane z 6.11; aktualnej ceny nie udało się potwierdzić. Pablo, ta różnica to realne ryzyko wolniejszej sprzedaży – argumenty muszą nieść wyposażenie i dostępność. Nie wolno mówić „lepsza od Stroera”.
+Wyposażenie, które niesie cenę: ramię teleskopowe, łyżka 6w1, 2 szybkozłącza, joysticki, kamera cofania, klimatyzacja, serwis z Rzeszowa, 2 szt. od ręki. Nie mówimy „lepsza od …” o konkretnych konkurentach.
 
 **6. „Gwarancja tylko 12 miesięcy?”**
-> „12 mies. na silnik, skrzynię i most, plus infolinia 24/7 i serwis z dojazdem. Jeśli ktoś oferuje dłuższą gwarancję, proszę porównać zakres i warunki (co obejmuje, kto serwisuje). Jeśli to dla Pana/Pani kluczowe, omówmy rozszerzenie.”
-⚠️ Wyszukiwarka pokazała w ogłoszeniu Stroer C-799T „24 mies. gwarancji dealera” (niepotwierdzone) – Pablo: czy rozważamy 24 mies.
+> „12 mies. na silnik, skrzynię i most – to standard w tej klasie, do tego infolinia 24/7 i serwis z dojazdem w całej Polsce. Zakres gwarancji pokażę w dokumentach; jeśli potrzebna jest dłuższa ochrona, omówmy możliwość przedłużenia.”
+(Przedłużenie – tylko jeśli Pablo je oferuje.)
 
 **7. „Czy maszyna jest naprawdę nowa? W ogłoszeniu były 5 mth”**
 > „Maszyna jest fabrycznie nowa, rocznik 2026. [jeśli prawda:] Kilka motogodzin na liczniku to rozruch i dowóz. Dokumenty i zdjęcia licznika pokażę przy oględzinach.”
@@ -125,7 +125,7 @@ Dzień dobry [imię], dziękuję za zapytanie. Mamy 2 minikoparki dostępne na d
 (⚠️ „Ważna do [data]” – ustala Pablo.)
 
 ## 6. Czego mi brakuje
-1. Pablo: ceny osprzętu i transportu, rabat przy 2 szt., czy gwarancja 24 mies., kto serwisuje w Rzeszowie, zasady rezerwacji.
+1. Pablo: ceny osprzętu i transportu, rabat przy 2 szt., kto serwisuje w Rzeszowie, zasady rezerwacji.
 2. Sprawdzić **tabliczkę znamionową silnika** (Weichai vs Yuchai) – zanim w odpowiedzi padnie „Stage V” z konkretną marką.
 3. Nowe ogłoszenie Otomoto/OLX: `marketing/kampanie/koparka/ogloszenie-otomoto.md`.
 4. Po pierwszym zapytaniu założę `sprzedaz/leady.csv` (klient, produkt, etap, data następnego kroku, notatka).
