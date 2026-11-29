@@ -1,5 +1,5 @@
 {
- "czas": "2026-11-28T12:21+01:00",
+ "czas": "2026-11-29T05:21+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -372,15 +372,15 @@
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "prezent na mikołajki",
+    "prezent na mikołajki dla dziewczyny",
     "prezent na mikołajki dla koleżanki z pracy",
     "prezent na mikołajki dla dzieci",
+    "prezent na mikołajki dla dzieci 9 lat",
     "prezent na mikołajki dla dzieci 8 lat",
     "prezent na mikołajki dla chłopaka",
     "prezent na mikołajki do przedszkola",
     "prezent na mikołajki dla dzieci 6 lat",
-    "prezent na mikołajki dla dzieci 5 lat",
-    "prezent na mikołajki dla dzieci 9 lat",
-    "prezent na mikołajki dla dziewczyny"
+    "prezent na mikołajki dla dzieci 5 lat"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -397,7 +397,6 @@
    "grupa": "koparka",
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
-    "koparko ładowarka",
     "koparko ładowarka olx",
     "koparko ładowarka jcb",
     "koparko ładowarka cat",
@@ -406,7 +405,8 @@
     "koparko ładowarka jcb 3cx",
     "koparko ładowarka ostrówek",
     "koparko ładowarka new holland",
-    "koparko ładowarka sprzedajemy"
+    "koparko ładowarka sprzedajemy",
+    "koparko ładowarka klasa 3"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -678,6 +678,32 @@
    "zmiana_oceny": 0
   },
   {
+   "fraza": "wiata drewniana",
+   "grupa": "altany i pergole",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "wiata drewniana",
+    "wiata drewniana jednospadowa",
+    "wiata drewniana na samochód",
+    "wiata drewniana na dwa samochody",
+    "wiata drewniana dwuspadowa",
+    "wiata drewniana do samodzielnego montażu",
+    "wiata drewniana na dwa auta",
+    "wiata drewniana ogrodowa",
+    "wiata drewniana dwuspadowa konstrukcja",
+    "wiata drewniana dwustanowiskowa"
+   ],
+   "pozycja_w_podpowiedziach": 1,
+   "popyt_0_1": 1.0,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 58,
+   "zmiana_oceny": 24
+  },
+  {
    "fraza": "stolik kawowy drewniany",
    "grupa": "meble i akcesoria",
    "znaczenie_biznesowe": "srednie",
@@ -840,14 +866,14 @@
    "podpowiedzi_google": [
     "pomysł na prezent",
     "pomysł na prezent dla kobiety",
+    "pomysł na prezent dla mężczyzny",
     "pomysł na prezent dla przyjaciółki",
     "pomysł na prezent na dzień nauczyciela",
     "pomysł na prezent dla mamy",
     "pomysł na prezent dla nauczyciela",
     "pomysł na prezent dla koleżanki",
     "pomysł na prezent dla 6 latki",
-    "pomysł na prezent dla 5 latki",
-    "pomysł na prezent dla 10 latki"
+    "pomysł na prezent dla 5 latki"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1191,32 +1217,6 @@
    "zmiana_oceny": 0
   },
   {
-   "fraza": "prezent dla niego",
-   "grupa": "oakywood",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "prezent dla niego",
-    "prezent dla niego na urodziny",
-    "prezent dla niego na swieta",
-    "prezent dla niego na rocznice",
-    "prezent dla niego na 40 urodziny",
-    "prezent dla niego pod choinke",
-    "prezent dla niego na 50 urodziny",
-    "prezent dla niego na 30 urodziny",
-    "prezent dla niego na dzien chlopaka",
-    "prezent dla niego na rocznicę ślubu"
-   ],
-   "pozycja_w_podpowiedziach": 4,
-   "popyt_0_1": 0.82,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 50,
-   "zmiana_oceny": 3
-  },
-  {
    "fraza": "drewniane dekoracje świąteczne",
    "grupa": "święta",
    "znaczenie_biznesowe": "srednie",
@@ -1271,6 +1271,32 @@
    "firmy": [],
    "ocena": 44,
    "zmiana_oceny": 0
+  },
+  {
+   "fraza": "prezent dla niego",
+   "grupa": "oakywood",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "prezent dla niego",
+    "prezent dla niego na urodziny",
+    "prezent dla niego na swieta",
+    "prezent dla niego na rocznice",
+    "prezent dla niego na 40 urodziny",
+    "prezent dla niego pod choinke",
+    "prezent dla niego na 50 urodziny",
+    "prezent dla niego na 30 urodziny",
+    "prezent dla niego na dzien chlopaka",
+    "prezent dla niego na rocznicę ślubu"
+   ],
+   "pozycja_w_podpowiedziach": 6,
+   "popyt_0_1": 0.7,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 44,
+   "zmiana_oceny": -6
   },
   {
    "fraza": "prezent na święta dla ogrodnika",
@@ -1436,14 +1462,14 @@
     "koparka dolores",
     "koparka łańcuchowa",
     "koparka zabawka",
-    "koparka kołowa",
     "koparka na pilota",
-    "koparka po angielsku",
     "koparka zdalnie sterowana",
-    "koparka łańcuchowa wynajem",
-    "koparka lego"
+    "koparka lego",
+    "koparka kołowa",
+    "koparka po angielsku",
+    "koparka łańcuchowa wynajem"
    ],
-   "pozycja_w_podpowiedziach": null,
+   "pozycja_w_podpowiedziach": 10,
    "popyt_0_1": 0.46,
    "liczba_podpowiedzi": 10,
    "wzmianki_konkurencji_24h": 0,
@@ -1486,32 +1512,6 @@
    "firmy": [],
    "ocena": 36,
    "zmiana_oceny": 0
-  },
-  {
-   "fraza": "wiata drewniana",
-   "grupa": "altany i pergole",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "wiata drewniana",
-    "wiata drewniana jednospadowa",
-    "wiata drewniana na samochód",
-    "wiata drewniana na dwa samochody",
-    "wiata drewniana dwuspadowa",
-    "wiata drewniana do samodzielnego montażu",
-    "wiata drewniana na dwa auta",
-    "wiata drewniana ogrodowa",
-    "wiata drewniana dwuspadowa konstrukcja",
-    "wiata drewniana dwustanowiskowa"
-   ],
-   "pozycja_w_podpowiedziach": null,
-   "popyt_0_1": 0.46,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 34,
-   "zmiana_oceny": -24
   },
   {
    "fraza": "tarcica",
@@ -2645,11 +2645,19 @@
    "z_frazy": "prezent dla taty majsterkowicza"
   },
   {
+   "fraza": "prezent na mikołajki dla dziewczyny",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
    "fraza": "prezent na mikołajki dla koleżanki z pracy",
    "z_frazy": "prezent na mikołajki"
   },
   {
    "fraza": "prezent na mikołajki dla dzieci",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla dzieci 9 lat",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2673,12 +2681,8 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla dzieci 9 lat",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla dziewczyny",
-   "z_frazy": "prezent na mikołajki"
+   "fraza": "pomysł na prezent dla mężczyzny",
+   "z_frazy": "pomysł na prezent"
   },
   {
    "fraza": "pomysł na prezent dla przyjaciółki",
@@ -2706,10 +2710,6 @@
   },
   {
    "fraza": "pomysł na prezent dla 5 latki",
-   "z_frazy": "pomysł na prezent"
-  },
-  {
-   "fraza": "pomysł na prezent dla 10 latki",
    "z_frazy": "pomysł na prezent"
   },
   {
@@ -2850,6 +2850,10 @@
   },
   {
    "fraza": "koparko ładowarka sprzedajemy",
+   "z_frazy": "koparko ładowarka"
+  },
+  {
+   "fraza": "koparko ładowarka klasa 3",
    "z_frazy": "koparko ładowarka"
   },
   {
@@ -3301,15 +3305,7 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka kołowa",
-   "z_frazy": "koparka"
-  },
-  {
    "fraza": "koparka na pilota",
-   "z_frazy": "koparka"
-  },
-  {
-   "fraza": "koparka po angielsku",
    "z_frazy": "koparka"
   },
   {
@@ -3317,11 +3313,19 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka łańcuchowa wynajem",
+   "fraza": "koparka lego",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka lego",
+   "fraza": "koparka kołowa",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka po angielsku",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka łańcuchowa wynajem",
    "z_frazy": "koparka"
   },
   {
