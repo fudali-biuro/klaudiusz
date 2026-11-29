@@ -493,3 +493,4 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | prezent na mikołajki dla koleżanki z pracy | prezent na mikołajki | 2026-11-27 |
 | sauna ogrodowa opalana drewnem | sauna ogrodowa | 2026-11-28 |
 | pomysł na prezent dla 10 latki | pomysł na prezent | 2026-11-28 |
+| drewno opałowe cały tir | drewno opałowe | 2026-11-29 |

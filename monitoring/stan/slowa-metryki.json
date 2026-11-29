@@ -1,5 +1,5 @@
 {
- "czas": "2026-11-29T05:21+01:00",
+ "czas": "2026-11-29T12:21+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -373,8 +373,8 @@
    "podpowiedzi_google": [
     "prezent na mikołajki",
     "prezent na mikołajki dla dziewczyny",
-    "prezent na mikołajki dla koleżanki z pracy",
     "prezent na mikołajki dla dzieci",
+    "prezent na mikołajki dla koleżanki z pracy",
     "prezent na mikołajki dla dzieci 9 lat",
     "prezent na mikołajki dla dzieci 8 lat",
     "prezent na mikołajki dla chłopaka",
@@ -397,6 +397,7 @@
    "grupa": "koparka",
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
+    "koparko ładowarka",
     "koparko ładowarka olx",
     "koparko ładowarka jcb",
     "koparko ładowarka cat",
@@ -405,8 +406,7 @@
     "koparko ładowarka jcb 3cx",
     "koparko ładowarka ostrówek",
     "koparko ładowarka new holland",
-    "koparko ładowarka sprzedajemy",
-    "koparko ładowarka klasa 3"
+    "koparko ładowarka sprzedajemy"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -701,7 +701,7 @@
    "srednie_zaangazowanie": 0,
    "firmy": [],
    "ocena": 58,
-   "zmiana_oceny": 24
+   "zmiana_oceny": 0
   },
   {
    "fraza": "stolik kawowy drewniany",
@@ -788,14 +788,14 @@
    "podpowiedzi_google": [
     "drewno opałowe",
     "drewno opałowe olx",
-    "drewno opałowe cena",
     "drewno opałowe podkarpackie tanio",
     "drewno opałowe lublin",
     "drewno opałowe warszawa",
     "drewno opałowe białystok",
     "drewno opałowe castorama",
     "drewno opałowe poznań",
-    "drewno opałowe rzeszów"
+    "drewno opałowe rzeszów",
+    "drewno opałowe cały tir"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1296,7 +1296,7 @@
    "srednie_zaangazowanie": 0,
    "firmy": [],
    "ocena": 44,
-   "zmiana_oceny": -6
+   "zmiana_oceny": 0
   },
   {
    "fraza": "prezent na święta dla ogrodnika",
@@ -1464,12 +1464,12 @@
     "koparka zabawka",
     "koparka na pilota",
     "koparka zdalnie sterowana",
-    "koparka lego",
     "koparka kołowa",
     "koparka po angielsku",
-    "koparka łańcuchowa wynajem"
+    "koparka łańcuchowa wynajem",
+    "koparka lego"
    ],
-   "pozycja_w_podpowiedziach": 10,
+   "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
    "liczba_podpowiedzi": 10,
    "wzmianki_konkurencji_24h": 0,
@@ -2405,10 +2405,6 @@
    "z_frazy": "tarcica"
   },
   {
-   "fraza": "drewno opałowe cena",
-   "z_frazy": "drewno opałowe"
-  },
-  {
    "fraza": "drewno opałowe podkarpackie tanio",
    "z_frazy": "drewno opałowe"
   },
@@ -2430,6 +2426,10 @@
   },
   {
    "fraza": "drewno opałowe rzeszów",
+   "z_frazy": "drewno opałowe"
+  },
+  {
+   "fraza": "drewno opałowe cały tir",
    "z_frazy": "drewno opałowe"
   },
   {
@@ -2649,11 +2649,11 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla koleżanki z pracy",
+   "fraza": "prezent na mikołajki dla dzieci",
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla dzieci",
+   "fraza": "prezent na mikołajki dla koleżanki z pracy",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2850,10 +2850,6 @@
   },
   {
    "fraza": "koparko ładowarka sprzedajemy",
-   "z_frazy": "koparko ładowarka"
-  },
-  {
-   "fraza": "koparko ładowarka klasa 3",
    "z_frazy": "koparko ładowarka"
   },
   {
@@ -3313,10 +3309,6 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka lego",
-   "z_frazy": "koparka"
-  },
-  {
    "fraza": "koparka kołowa",
    "z_frazy": "koparka"
   },
@@ -3326,6 +3318,10 @@
   },
   {
    "fraza": "koparka łańcuchowa wynajem",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka lego",
    "z_frazy": "koparka"
   },
   {
