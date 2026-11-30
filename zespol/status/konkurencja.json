@@ -1,12 +1,17 @@
 {
  "id": "konkurencja",
- "stan": "gotowe",
- "zadanie": "12:05 – bez nowych danych IG (Apify wstrzymany do 3.12)",
- "postep": 100,
- "aktualizacja": "2026-11-29T12:06+01:00",
+ "stan": "pracuje",
+ "zadanie": "Zmiana 5:05 – raport 30.11 + konta do komentowania",
+ "postep": null,
+ "aktualizacja": "2026-11-30T05:06+01:00",
  "makieta": false,
  "prosby": [],
  "dziennik": [
+  {
+   "czas": "2026-11-30T05:06+01:00",
+   "stan": "pracuje",
+   "tekst": "Zmiana 5:05 – raport 30.11 + konta do komentowania"
+  },
   {
    "czas": "2026-11-29T12:06+01:00",
    "stan": "gotowe",
@@ -201,11 +206,6 @@
    "czas": "2026-11-17T12:06+01:00",
    "stan": "gotowe",
    "tekst": "12:05 – bez nowych danych IG (Apify wstrzymany do 3.12)"
-  },
-  {
-   "czas": "2026-11-17T05:06+01:00",
-   "stan": "gotowe",
-   "tekst": "Raport konkurencji 17.11 gotowy (bez IG – Apify wstrzymany)"
   }
  ]
 }
