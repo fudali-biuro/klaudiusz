@@ -1,8 +1,8 @@
 {
  "id": "marketing",
- "stan": "pracuje",
- "zadanie": "Poniedziałek: plan tygodnia 30.11–6.12",
- "postep": null,
+ "stan": "gotowe",
+ "zadanie": "Plan tygodnia 30.11–6.12 gotowy; 20 pozycji czeka na Pablo w bibliotece (okno Mikołajek do 6.12)",
+ "postep": 100,
  "aktualizacja": "2026-11-30T05:35+01:00",
  "makieta": false,
  "prosby": [
@@ -78,6 +78,11 @@
   }
  ],
  "dziennik": [
+  {
+   "czas": "2026-11-30T05:35+01:00",
+   "stan": "gotowe",
+   "tekst": "Plan tygodnia 30.11–6.12 gotowy; 20 pozycji czeka na Pablo w bibliotece (okno Mikołajek do 6.12)"
+  },
   {
    "czas": "2026-11-30T05:35+01:00",
    "stan": "pracuje",
@@ -272,11 +277,6 @@
    "czas": "2026-11-17T14:45+01:00",
    "stan": "pracuje",
    "tekst": "Wpisuję decyzje Pabla i robię szkice"
-  },
-  {
-   "czas": "2026-11-17T14:41+01:00",
-   "stan": "czeka",
-   "tekst": "Pracownia tekstu: styl studio u Kuby"
   }
  ]
 }
