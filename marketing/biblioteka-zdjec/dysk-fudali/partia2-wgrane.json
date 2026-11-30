@@ -531,50 +531,56 @@
    "grupa": "Budowa i produkcja",
    "plik": "Montaz-dachu-domu-z-bali-FUDALI.jpg",
    "alt": "Montaż dachu domu z bali – realizacja FUDALI"
-  }
- ],
- "do_wgrania": [
+  },
   {
    "idx": 76,
-   "drive": "1pRE2Sr-RYt-SQFKlUxbYd_Q6i3tvp57w",
-   "title": "Dom z bali z wiezba dachowa FUDALI",
+   "id": 2460,
+   "grupa": "Budowa i produkcja",
+   "plik": "Dom-z-bali-z-wiezba-dachowa-FUDALI.jpg",
    "alt": "Dom z bali z więźbą dachową – realizacja FUDALI"
   },
   {
    "idx": 77,
-   "drive": "1IhX7eBIkNU4O-6REUzkxtFWoIicSj92c",
-   "title": "Dom z bali - pokrycie dachu FUDALI",
+   "id": 2461,
+   "grupa": "Budowa i produkcja",
+   "plik": "Dom-z-bali-pokrycie-dachu-FUDALI.jpg",
    "alt": "Dom z bali – pokrycie dachu – realizacja FUDALI"
   },
   {
    "idx": 78,
-   "drive": "1cmC4Rs2SKW7SahAnqtR9CmqGXhnudqgT",
-   "title": "Dom z bali - widok z boku FUDALI",
+   "id": 2462,
+   "grupa": "Budowa i produkcja",
+   "plik": "Dom-z-bali-widok-z-boku-FUDALI.jpg",
    "alt": "Dom z bali – widok z boku – realizacja FUDALI"
   },
   {
    "idx": 79,
-   "drive": "13yg6OrUNYsYIkcLGc06KfiStMLk9LaJ7",
-   "title": "Dom z bali przed montazem okien FUDALI",
+   "id": 2463,
+   "grupa": "Budowa i produkcja",
+   "plik": "Dom-z-bali-przed-montazem-okien-FUDALI.jpg",
    "alt": "Dom z bali przed montażem okien – realizacja FUDALI"
   },
   {
    "idx": 80,
-   "drive": "1plb-yIM08pNp-8LUA8zGMMuqao9B-jY2",
-   "title": "Wiezba dachowa domu szkieletowego FUDALI",
+   "id": 2464,
+   "grupa": "Budowa i produkcja",
+   "plik": "Wiezba-dachowa-domu-szkieletowego-FUDALI.jpg",
    "alt": "Więźba dachowa domu szkieletowego – realizacja FUDALI"
   },
   {
    "idx": 81,
-   "drive": "1BfvMPAefISVFftHNaHjWRITiJS8HG5lg",
-   "title": "Pakowanie mebla - instrukcja montazu FUDALI",
+   "id": 2465,
+   "grupa": "Budowa i produkcja",
+   "plik": "Pakowanie-mebla-instrukcja-montazu-FUDALI.jpg",
    "alt": "Pakowanie mebla – instrukcja montażu – realizacja FUDALI"
   },
   {
    "idx": 82,
-   "drive": "1UgSKXh5IceVssPMgetzcCshh7eu685IJ",
-   "title": "Produkt zapakowany do wysylki FUDALI",
+   "id": 2466,
+   "grupa": "Budowa i produkcja",
+   "plik": "Produkt-zapakowany-do-wysylki-FUDALI.jpg",
    "alt": "Produkt zapakowany do wysyłki – realizacja FUDALI"
   }
- ]
+ ],
+ "do_wgrania": []
 }

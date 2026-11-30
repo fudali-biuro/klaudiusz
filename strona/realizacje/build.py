@@ -11,7 +11,7 @@ old={'Altany':[(2352,'Altana-ogrodowa-FUDALI-z-kwiatami.jpg'),(2353,'Altana-ogro
 'Mała architektura':[(2366,'Taras-widokowy-z-lawostolem-FUDALI.jpg'),(2367,'Drewniana-platforma-z-balustrada-FUDALI.jpg'),(2368,'Lawka-i-kosz-drewniany-FUDALI.jpg'),(2369,'Drewniane-ogrodzenie-nad-zbiornikiem-FUDALI.jpg'),(2370,'Drewniane-tablice-informacyjne-FUDALI.jpg')],
 'Meble ogrodowe':[(2371,'Lezak-ogrodowy-FUDALI-pod-kwitnaca-wisnia.jpg'),(2372,'Lezak-ogrodowy-FUDALI-na-trawie.jpg')],
 'Budowa i produkcja':[]}
-IDS={75:2459}  # od idx 75 ID nie idą po kolei – dopisuj tu (idx: id)
+IDS={75: 2459, 76: 2460, 77: 2461, 78: 2462, 79: 2463, 80: 2464, 81: 2465, 82: 2466}  # od idx 75 ID nie idą po kolei – dopisuj tu (idx: id)
 OV={67:'Hala-produkcyjna-FUDALI-scaled.jpg'}
 G={k:[{'id':i,'url':UP+f} for i,f in v] for k,v in old.items()}
 for i in range(n):
