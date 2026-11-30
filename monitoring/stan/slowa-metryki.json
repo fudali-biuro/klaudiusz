@@ -1,5 +1,5 @@
 {
- "czas": "2026-11-29T12:21+01:00",
+ "czas": "2026-11-30T05:20+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -350,11 +350,11 @@
     "prezent pod choinkę dla kobiety",
     "prezent pod choinkę dla mamy",
     "prezent pod choinkę dla 10 latki",
+    "prezent pod choinkę film",
     "prezent pod choinkę dla męża",
     "prezent pod choinkę dla 9 latki",
     "prezent pod choinkę dla 8 latki",
-    "prezent pod choinkę dla 2 latka",
-    "prezent pod choinkę dla 5 latki"
+    "prezent pod choinkę dla 2 latka"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -372,15 +372,15 @@
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "prezent na mikołajki",
-    "prezent na mikołajki dla dziewczyny",
-    "prezent na mikołajki dla dzieci",
     "prezent na mikołajki dla koleżanki z pracy",
+    "prezent na mikołajki dla dzieci",
     "prezent na mikołajki dla dzieci 9 lat",
     "prezent na mikołajki dla dzieci 8 lat",
     "prezent na mikołajki dla chłopaka",
     "prezent na mikołajki do przedszkola",
     "prezent na mikołajki dla dzieci 6 lat",
-    "prezent na mikołajki dla dzieci 5 lat"
+    "prezent na mikołajki dla dzieci 5 lat",
+    "prezent na mikołajki dla 11 latki"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1217,6 +1217,32 @@
    "zmiana_oceny": 0
   },
   {
+   "fraza": "prezent dla niego",
+   "grupa": "oakywood",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "prezent dla niego",
+    "prezent dla niego na urodziny",
+    "prezent dla niego na swieta",
+    "prezent dla niego na rocznice",
+    "prezent dla niego na 40 urodziny",
+    "prezent dla niego pod choinke",
+    "prezent dla niego na 50 urodziny",
+    "prezent dla niego na 30 urodziny",
+    "prezent dla niego na dzien chlopaka",
+    "prezent dla niego na rocznicę ślubu"
+   ],
+   "pozycja_w_podpowiedziach": 5,
+   "popyt_0_1": 0.76,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 47,
+   "zmiana_oceny": 3
+  },
+  {
    "fraza": "drewniane dekoracje świąteczne",
    "grupa": "święta",
    "znaczenie_biznesowe": "srednie",
@@ -1265,32 +1291,6 @@
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 0.68,
    "liczba_podpowiedzi": 2,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 44,
-   "zmiana_oceny": 0
-  },
-  {
-   "fraza": "prezent dla niego",
-   "grupa": "oakywood",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "prezent dla niego",
-    "prezent dla niego na urodziny",
-    "prezent dla niego na swieta",
-    "prezent dla niego na rocznice",
-    "prezent dla niego na 40 urodziny",
-    "prezent dla niego pod choinke",
-    "prezent dla niego na 50 urodziny",
-    "prezent dla niego na 30 urodziny",
-    "prezent dla niego na dzien chlopaka",
-    "prezent dla niego na rocznicę ślubu"
-   ],
-   "pozycja_w_podpowiedziach": 6,
-   "popyt_0_1": 0.7,
-   "liczba_podpowiedzi": 10,
    "wzmianki_konkurencji_24h": 0,
    "wzmianki_konkurencji_7d": 0,
    "srednie_zaangazowanie": 0,
@@ -1460,14 +1460,14 @@
    "podpowiedzi_google": [
     "koparka",
     "koparka dolores",
-    "koparka łańcuchowa",
     "koparka zabawka",
-    "koparka na pilota",
-    "koparka zdalnie sterowana",
+    "koparka łańcuchowa",
+    "koparka bruder",
     "koparka kołowa",
+    "koparka na pilota",
     "koparka po angielsku",
-    "koparka łańcuchowa wynajem",
-    "koparka lego"
+    "koparka zdalnie sterowana",
+    "koparka łańcuchowa wynajem"
    ],
    "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
@@ -2581,6 +2581,10 @@
    "z_frazy": "prezent pod choinkę"
   },
   {
+   "fraza": "prezent pod choinkę film",
+   "z_frazy": "prezent pod choinkę"
+  },
+  {
    "fraza": "prezent pod choinkę dla męża",
    "z_frazy": "prezent pod choinkę"
   },
@@ -2594,10 +2598,6 @@
   },
   {
    "fraza": "prezent pod choinkę dla 2 latka",
-   "z_frazy": "prezent pod choinkę"
-  },
-  {
-   "fraza": "prezent pod choinkę dla 5 latki",
    "z_frazy": "prezent pod choinkę"
   },
   {
@@ -2645,15 +2645,11 @@
    "z_frazy": "prezent dla taty majsterkowicza"
   },
   {
-   "fraza": "prezent na mikołajki dla dziewczyny",
+   "fraza": "prezent na mikołajki dla koleżanki z pracy",
    "z_frazy": "prezent na mikołajki"
   },
   {
    "fraza": "prezent na mikołajki dla dzieci",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla koleżanki z pracy",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2678,6 +2674,10 @@
   },
   {
    "fraza": "prezent na mikołajki dla dzieci 5 lat",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla 11 latki",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -3293,19 +3293,15 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka łańcuchowa",
-   "z_frazy": "koparka"
-  },
-  {
    "fraza": "koparka zabawka",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka na pilota",
+   "fraza": "koparka łańcuchowa",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zdalnie sterowana",
+   "fraza": "koparka bruder",
    "z_frazy": "koparka"
   },
   {
@@ -3313,15 +3309,19 @@
    "z_frazy": "koparka"
   },
   {
+   "fraza": "koparka na pilota",
+   "z_frazy": "koparka"
+  },
+  {
    "fraza": "koparka po angielsku",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka łańcuchowa wynajem",
+   "fraza": "koparka zdalnie sterowana",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka lego",
+   "fraza": "koparka łańcuchowa wynajem",
    "z_frazy": "koparka"
   },
   {

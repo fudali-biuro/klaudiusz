@@ -494,3 +494,5 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | sauna ogrodowa opalana drewnem | sauna ogrodowa | 2026-11-28 |
 | pomysł na prezent dla 10 latki | pomysł na prezent | 2026-11-28 |
 | drewno opałowe cały tir | drewno opałowe | 2026-11-29 |
+| prezent pod choinkę film | prezent pod choinkę | 2026-11-30 |
+| prezent na mikołajki dla 11 latki | prezent na mikołajki | 2026-11-30 |
