@@ -1,9 +1,9 @@
 {
  "id": "pozycjonowanie",
- "stan": "gotowe",
- "zadanie": "Trendy 30.11: tylko produkty ogrodowe (zima, spadki); reszta grup zablokowana limitem Google – ponowię",
- "postep": 100,
- "aktualizacja": "2026-11-30T06:17+01:00",
+ "stan": "pracuje",
+ "zadanie": "Ponawiam brakujące grupy Trends (maszyny, prezenty)",
+ "postep": null,
+ "aktualizacja": "2026-11-30T12:16+01:00",
  "makieta": false,
  "prosby": [
   {
@@ -18,6 +18,11 @@
   }
  ],
  "dziennik": [
+  {
+   "czas": "2026-11-30T12:16+01:00",
+   "stan": "pracuje",
+   "tekst": "Ponawiam brakujące grupy Trends (maszyny, prezenty)"
+  },
   {
    "czas": "2026-11-30T06:17+01:00",
    "stan": "gotowe",
@@ -212,11 +217,6 @@
    "czas": "2026-11-09T05:16+01:00",
    "stan": "pracuje",
    "tekst": "Trendy tygodnia"
-  },
-  {
-   "czas": "2026-11-06T16:28+01:00",
-   "stan": "gotowe",
-   "tekst": "Tematy z wyszukiwań dla IG: marketing/instagram/tematy-z-wyszukiwan.md"
   }
  ]
 }
