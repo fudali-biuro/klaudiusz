@@ -107,7 +107,7 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
     nie z archiwum – procedura w `zespol/zadania/marketing-buffer-posty.md` („🔒 Linki do zdjęć”). Klucze tylko w zmiennych środowiska.
 
 ## 27.11.2026 – zasady sklepu i kategorii (uwagi współpracowniczki przekazane przez Pablo: „wykonaj i zapamiętaj”)
-- **Kategorie mają mówić klientowi, co w nich jest.** Unikać ogólników („Architektura” – mała? duża? domy?). Obecnie: Altany i domki (architektura ogrodowa), Drewutnie, Meble ogrodowe, FUDALI Home, Akcesoria, Przydatne produkty, Tarcica i deski, + osobno Maszyny budowlane.
+- **Kategorie mają mówić klientowi, co w nich jest.** Unikać ogólników („Architektura” – mała? duża? domy?). Obecnie: Altany i domki (architektura ogrodowa), Drewutnie, Meble ogrodowe, FUDALI Home, Akcesoria, Akcesoria do mebli ogrodowych (dawniej „Przydatne produkty” – zmiana 30.11), Wyroby tartaczne, + osobno Maszyny budowlane.
 - **„Drewno konstrukcyjne” = nie używać**, chyba że sprzedajemy prefabrykowane elementy konstrukcyjne – mamy tartak, więc „Tarcica i deski”.
 - **Ogród osobno, dom osobno.** Meble ogrodowe = ławki, kosze na śmieci, donice, leżaki ogrodowe. Meble i dodatki do domu = **FUDALI Home**. Produkt trafia tam, gdzie się go używa (może być w dwóch, jeśli pasuje do obu).
 - **Akcesoria = małe rzeczy**: otwieracze, podkładki pod kubki i telefony, drobiazgi. Hasło krótkie i na temat: „Drobiazgi z charakterem”.
@@ -130,3 +130,10 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
 ## 28.11.2026 – nowa cena koparko-ładowarki
 33. **Shanmon Fuji 388 = 289 975 zł netto (356 669 zł brutto)** – zmiana Pablo 28.11 (strona już poprawiona). Cena 250 000 zł jest nieaktualna:
     nie używać w żadnym nowym poście, ogłoszeniu ani reklamie. Poprawki starych materiałów: `marketing/kampanie/koparka/zmiana-ceny-2026-11-28.md`.
+
+## 30.11.2026 – nazwy kategorii (Pablo: „nie rób kategorii w stylu Przydatne produkty, to nie określa zupełnie nic”)
+34. **Nazwa kategorii = konkretnie, co w niej kupisz.** Żadnych ogólników typu „Przydatne produkty”, „Różne”, „Inne” – klient nie wie,
+    co tam znajdzie, to dezorganizacja sprzedaży. Wzór: „Akcesoria do mebli ogrodowych” (poduszki, sznurki itp. dokupowane do leżaków).
+    Kategoria 85 „Przydatne produkty” → **„Akcesoria do mebli ogrodowych”** (`/kategorie/akcesoria-do-mebli-ogrodowych/`);
+    stojak na drewno kominkowe przeniesiony do Drewutni. Dotyczy też postów, ogłoszeń i opisów (Ola, Marek, Greta).
+- Wygląd w Google ma być estetyczny: ikonka strony (F + liść), nazwa „FUDALI”, aktualne opisy stron (bez domków, altan na sprzedaż i drewna opałowego).
