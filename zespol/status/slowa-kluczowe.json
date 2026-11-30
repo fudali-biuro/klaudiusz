@@ -1,12 +1,17 @@
 {
  "id": "slowa-kluczowe",
- "stan": "pracuje",
- "zadanie": "Pomiar gotowy – piszę podsumowanie",
- "postep": null,
+ "stan": "gotowe",
+ "zadanie": "Pomiar 12:20 gotowy; zasięg Trends zablokowany przez Google (429) – jutro",
+ "postep": 100,
  "aktualizacja": "2026-11-30T12:22+01:00",
  "makieta": false,
  "prosby": [],
  "dziennik": [
+  {
+   "czas": "2026-11-30T12:22+01:00",
+   "stan": "gotowe",
+   "tekst": "Pomiar 12:20 gotowy; zasięg Trends zablokowany przez Google (429) – jutro"
+  },
   {
    "czas": "2026-11-30T12:22+01:00",
    "stan": "pracuje",
@@ -201,11 +206,6 @@
    "czas": "2026-11-25T12:20+01:00",
    "stan": "pracuje",
    "tekst": "Pomiar 12:20 + podsumowanie dnia"
-  },
-  {
-   "czas": "2026-11-25T05:23+01:00",
-   "stan": "gotowe",
-   "tekst": "Pomiar 5:20 gotowy; teksty bez nowych szkiców"
   }
  ]
 }
