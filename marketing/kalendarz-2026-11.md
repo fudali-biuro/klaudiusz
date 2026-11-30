@@ -62,3 +62,15 @@ Nic nie publikuję; szkice w Buffer tylko po OK Pablo.
 **Wniosek i propozycja zmiany terminów (nic nie zmieniam bez zgody):** dwie gotowe serie „styl studio” mają dziś terminy w styczniu, a pasują do szczytu zasięgu: otwieracz „Kot” (prezent dla faceta, 49 zł) → ok. 3.12; stolik składany (229 zł) → ok. 30.11. Przy otwieraczu hak „na Mikołajki” wraca jako dopisek po pracowni tekstu (Kuba + Bartek). Szkice w Buffer dostałyby nowe daty (nadal draft).
 **Jak wyprzedzamy Bogateco i Ecofurn:** rywale nie mają mebli i prezentów z drewna w sezonie świątecznym – my wchodzimy we frazy prezentowe i „stolik kawowy”, zanim zrobią to oni.
 **Tydzień:** czw 26.11 packshot leżaka (IG + relacja + FB), reszta czeka na decyzje Pablo w bibliotece.
+
+
+## 📅 Plan tygodnia 30.11–6.12.2026 (Ola, pon 30.11)
+**Stan:** w bibliotece czeka na Pablo 20 pozycji (decyzji od 17.11 14:50 brak): 7 galerii FB z listopada, Black Friday i „leżak ciemny brąz” (IG/FB/pin), kampania **maszyny-seo** (4 galerie FB/IG + pin EN, 30.11–4.12), otwieracz Kot (nowa wersja tekstu na mikołajki, w Buffer na 3.12) i FB „Święta z leżakiem”. Nic nie dokładam na zapas (lekcja 29) – nowych postów nie ma sensu robić, dopóki Pablo nie przejrzy tego, co jest.
+**Zasięg (Kuba 23.11):** „prezent na mikołajki” ≈107, „prezent świąteczny” ≈108, „prezent dla taty” ≈58, „stolik kawowy drewniany” na rocznym szczycie. **Okno Mikołajek zamyka się 6.12** – ostatni tydzień na posty prezentowe (otwieracz Kot 49 zł, podkładka, leżak „na prezent”).
+**Do zrobienia w tym tygodniu (z tego, co już jest):**
+- **wt 1.12 / czw 3.12:** maszyny-seo IG/FB w bibliotece – Pablo decyduje (po OK → szkice w Buffer, nie wcześniej);
+- **czw 3.12 (Buffer, szkic):** otwieracz Kot – 4 szkice, nowy tekst „na mikołajki” czeka na „Tekst OK”; przesunięcie na 28.11 nie weszło (zatwierdzenie edycji w Buforze nie przeszło) – po 28.11 temat nieaktualny, termin 3.12 zostaje;
+- **pt 4.12:** FB „Święta z leżakiem” i pin maszyn;
+- strona maszyn: treści końcowe w `marketing/kampanie/maszyny-seo/tresci/final/` czekają na odpowiedzi Pablo (README tam).
+**Jak wyprzedzamy Bogateco i Ecofurn:** w sezonie prezentowym rywale (domki/altany i meble) nie pokazują drobnych prezentów z drewna – my mamy otwieracz Kot, podkładkę i leżak „na prezent” przed 6.12; w maszynach nikt w Polsce nie ma widocznej strony Shanmon, co zajmują nasze treści.
+Nic nie publikuję; szkice w Buffer tylko po OK Pablo.
