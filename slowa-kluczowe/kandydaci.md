@@ -496,3 +496,4 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | drewno opałowe cały tir | drewno opałowe | 2026-11-29 |
 | prezent pod choinkę film | prezent pod choinkę | 2026-11-30 |
 | prezent na mikołajki dla 11 latki | prezent na mikołajki | 2026-11-30 |
+| koparko ładowarka volvo | koparko ładowarka | 2026-11-30 |
