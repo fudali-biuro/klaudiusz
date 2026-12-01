@@ -1,12 +1,17 @@
 {
  "id": "slowa-kluczowe",
- "stan": "gotowe",
- "zadanie": "Pomiar 12:20 gotowy; zasięg Trends zablokowany przez Google (429) – jutro",
- "postep": 100,
- "aktualizacja": "2026-11-30T12:22+01:00",
+ "stan": "pracuje",
+ "zadanie": "Pomiar 5:20 + próba zasięgu Trends",
+ "postep": null,
+ "aktualizacja": "2026-12-01T05:21+01:00",
  "makieta": false,
  "prosby": [],
  "dziennik": [
+  {
+   "czas": "2026-12-01T05:21+01:00",
+   "stan": "pracuje",
+   "tekst": "Pomiar 5:20 + próba zasięgu Trends"
+  },
   {
    "czas": "2026-11-30T12:22+01:00",
    "stan": "gotowe",
@@ -201,11 +206,6 @@
    "czas": "2026-11-25T12:20+01:00",
    "stan": "pracuje",
    "tekst": "Mierzę ważność fraz (Google + konkurencja)"
-  },
-  {
-   "czas": "2026-11-25T12:20+01:00",
-   "stan": "pracuje",
-   "tekst": "Pomiar 12:20 + podsumowanie dnia"
   }
  ]
 }
