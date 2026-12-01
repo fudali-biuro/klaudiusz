@@ -11,6 +11,7 @@ Priorytet: A+ = główny rywal (Bogateco / Płoty Ogrodowe – śledzić codzien
 | Altanka (sklep.altanka.com.pl) | https://sklep.altanka.com.pl | [@sklepaltanka](https://www.instagram.com/sklepaltanka/) | — | A | tak | [firmy/altanka.md](firmy/altanka.md) |
 | Drewform | — | — | — | A | tak | [firmy/drewform.md](firmy/drewform.md) |
 | DREWNOTRIK | — | — | — | A | tak | [firmy/drewnotrik.md](firmy/drewnotrik.md) |
+| Elite Home (budynki modułowe / kapsuły) | https://elitehome.com.pl/ | [@elitehome_poland](https://www.instagram.com/elitehome_poland/) | — | A | tak | [firmy/elite-home.md](firmy/elite-home.md) |
 | Holz-Paw | https://www.oferteo.pl/holz-paw-uslugi-stolarskie/firma/5647778 | — | — | A | tak | [firmy/holz-paw.md](firmy/holz-paw.md) |
 | Mokko Spa (domy kapsułowe) | https://mokkospa.pl/domy-kapsulowe | — | — | A | tak | [firmy/mokko-spa.md](firmy/mokko-spa.md) |
 | Oakywood | https://oakywood.shop | [@oakywood](https://www.instagram.com/oakywood/) | — | A | tak | [firmy/oakywood.md](firmy/oakywood.md) |
