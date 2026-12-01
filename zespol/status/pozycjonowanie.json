@@ -1,9 +1,9 @@
 {
  "id": "pozycjonowanie",
  "stan": "gotowe",
- "zadanie": "Zmiana 12:15: brak tekstów do korekty; Trends maszyn/prezentów nadal blokuje limit Google – ponowię jutro",
+ "zadanie": "Trendy uzupełnione: prezenty (mikołajki +831%, dla taty +141%) i maszyny (stały zasięg); brak tekstów do korekty",
  "postep": 100,
- "aktualizacja": "2026-11-30T12:25+01:00",
+ "aktualizacja": "2026-12-01T05:20+01:00",
  "makieta": false,
  "prosby": [
   {
@@ -18,6 +18,11 @@
   }
  ],
  "dziennik": [
+  {
+   "czas": "2026-12-01T05:20+01:00",
+   "stan": "gotowe",
+   "tekst": "Trendy uzupełnione: prezenty (mikołajki +831%, dla taty +141%) i maszyny (stały zasięg); brak tekstów do korekty"
+  },
   {
    "czas": "2026-11-30T12:25+01:00",
    "stan": "gotowe",
@@ -212,11 +217,6 @@
    "czas": "2026-11-16T05:15+01:00",
    "stan": "pracuje",
    "tekst": "Trendy tygodnia"
-  },
-  {
-   "czas": "2026-11-09T05:18+01:00",
-   "stan": "gotowe",
-   "tekst": "Trendy 09.11: prezenty ruszyły (mikołajki ×3), stolik kawowy na szczycie roku; leżak tylko jako prezent"
   }
  ]
 }
