@@ -1,12 +1,17 @@
 {
  "id": "konkurencja",
- "stan": "pracuje",
- "zadanie": "12:05 – sprawdzam koniec akcji Oakywood",
- "postep": null,
+ "stan": "gotowe",
+ "zadanie": "12:05 – bez danych IG (Apify do 3.12); Oakywood przedłużył BF",
+ "postep": 100,
  "aktualizacja": "2026-12-01T12:06+01:00",
  "makieta": false,
  "prosby": [],
  "dziennik": [
+  {
+   "czas": "2026-12-01T12:06+01:00",
+   "stan": "gotowe",
+   "tekst": "12:05 – bez danych IG (Apify do 3.12); Oakywood przedłużył BF"
+  },
   {
    "czas": "2026-12-01T12:06+01:00",
    "stan": "pracuje",
@@ -201,11 +206,6 @@
    "czas": "2026-11-19T12:06+01:00",
    "stan": "gotowe",
    "tekst": "12:05 – bez nowych danych IG (Apify wstrzymany do 3.12)"
-  },
-  {
-   "czas": "2026-11-19T05:06+01:00",
-   "stan": "gotowe",
-   "tekst": "Raport 19.11 gotowy: Ecofurn −30% na EcoChair (start BF u rywala)"
   }
  ]
 }
