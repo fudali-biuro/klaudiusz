@@ -1,5 +1,5 @@
 {
- "czas": "2026-11-23T05:24+01:00",
+ "czas": "2026-12-01T05:25+01:00",
  "kotwica": "drewutnia",
  "geo": "PL",
  "zbiory": [
@@ -9,172 +9,172 @@
   "drewutnia": {
    "zasieg_12m": 100.0,
    "zasieg_teraz": 100.0,
-   "srednia_12m_surowa": 49.9,
-   "ost_4tyg_surowa": 32.5,
-   "zmiana_proc": -33,
+   "srednia_12m_surowa": 50.1,
+   "ost_4tyg_surowa": 29.8,
+   "zmiana_proc": -36,
    "szczyt": "2026-03-29",
-   "teraz_vs_szczyt_proc": 32
+   "teraz_vs_szczyt_proc": 30
   },
   "altana drewniana": {
-   "zasieg_12m": 46.1,
-   "zasieg_teraz": 21.5,
-   "srednia_12m_surowa": 23.0,
-   "ost_4tyg_surowa": 7.0,
-   "zmiana_proc": 100,
-   "szczyt": "2026-05-03",
-   "teraz_vs_szczyt_proc": 11
+   "zasieg_12m": 48.9,
+   "zasieg_teraz": 28.5,
+   "srednia_12m_surowa": 24.5,
+   "ost_4tyg_surowa": 8.5,
+   "zmiana_proc": 21,
+   "szczyt": "2026-04-26",
+   "teraz_vs_szczyt_proc": 15
   },
   "domek ogrodowy drewniany": {
    "zasieg_12m": 29.5,
-   "zasieg_teraz": 16.0,
-   "srednia_12m_surowa": 14.7,
-   "ost_4tyg_surowa": 5.2,
-   "zmiana_proc": 16,
-   "szczyt": "2026-04-26",
-   "teraz_vs_szczyt_proc": 14
+   "zasieg_teraz": 9.4,
+   "srednia_12m_surowa": 14.8,
+   "ost_4tyg_surowa": 2.8,
+   "zmiana_proc": null,
+   "szczyt": "2026-04-19",
+   "teraz_vs_szczyt_proc": 7
   },
   "wiata drewniana": {
-   "zasieg_12m": 57.5,
+   "zasieg_12m": 58.7,
    "zasieg_teraz": 47.7,
-   "srednia_12m_surowa": 28.7,
-   "ost_4tyg_surowa": 15.5,
-   "zmiana_proc": -36,
-   "szczyt": "2026-04-19",
-   "teraz_vs_szczyt_proc": 32
+   "srednia_12m_surowa": 29.4,
+   "ost_4tyg_surowa": 14.2,
+   "zmiana_proc": -32,
+   "szczyt": "2026-04-12",
+   "teraz_vs_szczyt_proc": 30
   },
   "pergola drewniana": {
-   "zasieg_12m": 61.3,
-   "zasieg_teraz": 21.5,
-   "srednia_12m_surowa": 30.6,
-   "ost_4tyg_surowa": 7.0,
-   "zmiana_proc": 0,
+   "zasieg_12m": 60.1,
+   "zasieg_teraz": 17.4,
+   "srednia_12m_surowa": 30.1,
+   "ost_4tyg_surowa": 5.2,
+   "zmiana_proc": null,
    "szczyt": "2026-04-26",
-   "teraz_vs_szczyt_proc": 8
+   "teraz_vs_szczyt_proc": 6
   },
   "leżak drewniany": {
-   "zasieg_12m": 17.6,
-   "zasieg_teraz": 2.5,
-   "srednia_12m_surowa": 8.8,
+   "zasieg_12m": 17.2,
+   "zasieg_teraz": 2.7,
+   "srednia_12m_surowa": 8.6,
    "ost_4tyg_surowa": 0.8,
    "zmiana_proc": null,
    "szczyt": "2026-06-21",
    "teraz_vs_szczyt_proc": 2
   },
   "meble ogrodowe drewniane": {
-   "zasieg_12m": 12.6,
-   "zasieg_teraz": 4.6,
-   "srednia_12m_surowa": 6.3,
-   "ost_4tyg_surowa": 1.5,
+   "zasieg_12m": 12.0,
+   "zasieg_teraz": 2.7,
+   "srednia_12m_surowa": 6.0,
+   "ost_4tyg_surowa": 0.8,
    "zmiana_proc": null,
    "szczyt": "2026-05-03",
-   "teraz_vs_szczyt_proc": 6
+   "teraz_vs_szczyt_proc": 4
   },
   "drewno opałowe": {
-   "zasieg_12m": 98.8,
-   "zasieg_teraz": 138.5,
-   "srednia_12m_surowa": 49.3,
-   "ost_4tyg_surowa": 45.0,
-   "zmiana_proc": -20,
+   "zasieg_12m": 95.8,
+   "zasieg_teraz": 170.5,
+   "srednia_12m_surowa": 48.0,
+   "ost_4tyg_surowa": 50.8,
+   "zmiana_proc": 3,
    "szczyt": "2026-02-01",
-   "teraz_vs_szczyt_proc": 45
+   "teraz_vs_szczyt_proc": 51
   },
   "tarcica": {
-   "zasieg_12m": 45.1,
-   "zasieg_teraz": 56.9,
-   "srednia_12m_surowa": 22.5,
-   "ost_4tyg_surowa": 18.5,
-   "zmiana_proc": -8,
+   "zasieg_12m": 42.7,
+   "zasieg_teraz": 61.1,
+   "srednia_12m_surowa": 21.4,
+   "ost_4tyg_surowa": 18.2,
+   "zmiana_proc": -2,
    "szczyt": "2026-03-08",
-   "teraz_vs_szczyt_proc": 60
+   "teraz_vs_szczyt_proc": 61
   },
   "domek letniskowy": {
-   "zasieg_12m": 130.3,
-   "zasieg_teraz": 116.9,
-   "srednia_12m_surowa": 65.0,
-   "ost_4tyg_surowa": 38.0,
-   "zmiana_proc": -16,
+   "zasieg_12m": 130.7,
+   "zasieg_teraz": 120.8,
+   "srednia_12m_surowa": 65.5,
+   "ost_4tyg_surowa": 36.0,
+   "zmiana_proc": -18,
    "szczyt": "2026-07-26",
-   "teraz_vs_szczyt_proc": 38
+   "teraz_vs_szczyt_proc": 36
   },
   "stolik kawowy drewniany": {
-   "zasieg_12m": 31.1,
-   "zasieg_teraz": 63.1,
-   "srednia_12m_surowa": 15.5,
-   "ost_4tyg_surowa": 20.5,
-   "zmiana_proc": 17,
-   "szczyt": "2026-11-22",
-   "teraz_vs_szczyt_proc": 82
+   "zasieg_12m": 32.1,
+   "zasieg_teraz": 65.4,
+   "srednia_12m_surowa": 16.1,
+   "ost_4tyg_surowa": 19.5,
+   "zmiana_proc": 2,
+   "szczyt": "2026-09-20",
+   "teraz_vs_szczyt_proc": 75
   },
   "sauna ogrodowa": {
-   "zasieg_12m": 43.9,
-   "zasieg_teraz": 70.2,
-   "srednia_12m_surowa": 21.9,
-   "ost_4tyg_surowa": 22.8,
-   "zmiana_proc": 11,
+   "zasieg_12m": 42.9,
+   "zasieg_teraz": 70.5,
+   "srednia_12m_surowa": 21.5,
+   "ost_4tyg_surowa": 21.0,
+   "zmiana_proc": -4,
    "szczyt": "2025-12-28",
-   "teraz_vs_szczyt_proc": 65
+   "teraz_vs_szczyt_proc": 60
   },
   "koparko ładowarka": {
-   "zasieg_12m": 64.3,
-   "zasieg_teraz": 96.0,
-   "srednia_12m_surowa": 32.1,
-   "ost_4tyg_surowa": 31.2,
-   "zmiana_proc": -4,
-   "szczyt": "2026-03-22",
-   "teraz_vs_szczyt_proc": 65
+   "zasieg_12m": 64.9,
+   "zasieg_teraz": 110.1,
+   "srednia_12m_surowa": 32.5,
+   "ost_4tyg_surowa": 32.8,
+   "zmiana_proc": 8,
+   "szczyt": "2026-03-08",
+   "teraz_vs_szczyt_proc": 70
   },
   "pomysł na prezent": {
-   "zasieg_12m": 30.3,
-   "zasieg_teraz": 69.2,
-   "srednia_12m_surowa": 15.1,
-   "ost_4tyg_surowa": 22.5,
-   "zmiana_proc": 91,
+   "zasieg_12m": 29.7,
+   "zasieg_teraz": 94.6,
+   "srednia_12m_surowa": 14.9,
+   "ost_4tyg_surowa": 28.2,
+   "zmiana_proc": 109,
    "szczyt": "2025-12-07",
-   "teraz_vs_szczyt_proc": 35
+   "teraz_vs_szczyt_proc": 45
   },
   "prezent dla taty": {
    "zasieg_12m": 33.1,
-   "zasieg_teraz": 57.8,
-   "srednia_12m_surowa": 16.5,
-   "ost_4tyg_surowa": 18.8,
-   "zmiana_proc": 114,
+   "zasieg_teraz": 87.2,
+   "srednia_12m_surowa": 16.6,
+   "ost_4tyg_surowa": 26.0,
+   "zmiana_proc": 141,
    "szczyt": "2025-12-14",
-   "teraz_vs_szczyt_proc": 22
+   "teraz_vs_szczyt_proc": 31
   },
   "prezent na mikołajki": {
-   "zasieg_12m": 13.2,
-   "zasieg_teraz": 107.1,
-   "srednia_12m_surowa": 6.6,
-   "ost_4tyg_surowa": 34.8,
-   "zmiana_proc": 729,
+   "zasieg_12m": 14.8,
+   "zasieg_teraz": 201.3,
+   "srednia_12m_surowa": 7.4,
+   "ost_4tyg_surowa": 60.0,
+   "zmiana_proc": 823,
    "szczyt": "2025-11-30",
-   "teraz_vs_szczyt_proc": 35
+   "teraz_vs_szczyt_proc": 60
   },
   "prezent pod choinkę": {
    "zasieg_12m": 11.4,
-   "zasieg_teraz": 52.3,
+   "zasieg_teraz": 76.5,
    "srednia_12m_surowa": 5.7,
-   "ost_4tyg_surowa": 17.0,
-   "zmiana_proc": 386,
+   "ost_4tyg_surowa": 22.8,
+   "zmiana_proc": 443,
    "szczyt": "2025-12-14",
-   "teraz_vs_szczyt_proc": 25
-  },
-  "prezent świąteczny": {
-   "zasieg_12m": 20.2,
-   "zasieg_teraz": 108.3,
-   "srednia_12m_surowa": 10.1,
-   "ost_4tyg_surowa": 35.2,
-   "zmiana_proc": 468,
-   "szczyt": "2025-12-07",
    "teraz_vs_szczyt_proc": 35
   },
+  "prezent świąteczny": {
+   "zasieg_12m": 20.8,
+   "zasieg_teraz": 159.4,
+   "srednia_12m_surowa": 10.4,
+   "ost_4tyg_surowa": 47.5,
+   "zmiana_proc": 332,
+   "szczyt": "2025-12-07",
+   "teraz_vs_szczyt_proc": 48
+  },
   "olej do drewna na zewnątrz": {
-   "zasieg_12m": 0.8,
+   "zasieg_12m": 0.6,
    "zasieg_teraz": 0.0,
-   "srednia_12m_surowa": 0.4,
+   "srednia_12m_surowa": 0.3,
    "ost_4tyg_surowa": 0.0,
    "zmiana_proc": null,
-   "szczyt": "2026-06-07",
+   "szczyt": "2026-07-12",
    "teraz_vs_szczyt_proc": 0
   },
   "jak zabezpieczyć meble ogrodowe": {
@@ -183,53 +183,53 @@
    "srednia_12m_surowa": 0.0,
    "ost_4tyg_surowa": 0.0,
    "zmiana_proc": null,
-   "szczyt": "2025-11-23",
+   "szczyt": "2025-11-30",
    "teraz_vs_szczyt_proc": 0
   },
   "koparka na sprzedaż": {
    "zasieg_12m": 0.0,
-   "zasieg_teraz": 0.6,
+   "zasieg_teraz": 0.0,
    "srednia_12m_surowa": 0.0,
-   "ost_4tyg_surowa": 0.2,
+   "ost_4tyg_surowa": 0.0,
    "zmiana_proc": null,
-   "szczyt": "2026-11-15",
-   "teraz_vs_szczyt_proc": 20
+   "szczyt": "2025-11-30",
+   "teraz_vs_szczyt_proc": 0
   },
   "jcb 3cx": {
-   "zasieg_12m": 14.6,
-   "zasieg_teraz": 19.1,
-   "srednia_12m_surowa": 7.3,
-   "ost_4tyg_surowa": 6.2,
-   "zmiana_proc": -17,
-   "szczyt": "2026-03-29",
-   "teraz_vs_szczyt_proc": 62
+   "zasieg_12m": 15.0,
+   "zasieg_teraz": 25.2,
+   "srednia_12m_surowa": 7.5,
+   "ost_4tyg_surowa": 7.5,
+   "zmiana_proc": -4,
+   "szczyt": "2026-01-25",
+   "teraz_vs_szczyt_proc": 75
   },
   "koparko ładowarka olx": {
-   "zasieg_12m": 4.0,
-   "zasieg_teraz": 4.6,
-   "srednia_12m_surowa": 2.0,
-   "ost_4tyg_surowa": 1.5,
-   "zmiana_proc": -17,
-   "szczyt": "2025-12-14",
-   "teraz_vs_szczyt_proc": 38
+   "zasieg_12m": 4.2,
+   "zasieg_teraz": 4.0,
+   "srednia_12m_surowa": 2.1,
+   "ost_4tyg_surowa": 1.2,
+   "zmiana_proc": -40,
+   "szczyt": "2026-03-15",
+   "teraz_vs_szczyt_proc": 30
   },
   "stołki drewniane": {
    "zasieg_12m": 0.0,
-   "zasieg_teraz": 1.5,
+   "zasieg_teraz": 0.0,
    "srednia_12m_surowa": 0.0,
-   "ost_4tyg_surowa": 0.5,
+   "ost_4tyg_surowa": 0.0,
    "zmiana_proc": null,
-   "szczyt": "2026-11-08",
-   "teraz_vs_szczyt_proc": 25
+   "szczyt": "2025-11-30",
+   "teraz_vs_szczyt_proc": 0
   },
   "prezent dla mamy": {
-   "zasieg_12m": 42.5,
-   "zasieg_teraz": 73.8,
-   "srednia_12m_surowa": 21.2,
-   "ost_4tyg_surowa": 24.0,
-   "zmiana_proc": 69,
+   "zasieg_12m": 43.1,
+   "zasieg_teraz": 110.7,
+   "srednia_12m_surowa": 21.6,
+   "ost_4tyg_surowa": 33.0,
+   "zmiana_proc": 117,
    "szczyt": "2025-12-14",
-   "teraz_vs_szczyt_proc": 24
+   "teraz_vs_szczyt_proc": 33
   }
  }
 }
