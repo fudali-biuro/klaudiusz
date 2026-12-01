@@ -513,3 +513,5 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | półka na biurko organizer | półka na biurko | 2026-12-01 |
 | prezent dla niego swieta | prezent dla niego | 2026-12-01 |
 | prezent dla niego na mikołaja | prezent dla niego | 2026-12-01 |
+| prezent na mikołajki dla 13 latki | prezent na mikołajki | 2026-12-01 |
+| prezent na mikołajki dla 3 latka | prezent na mikołajki | 2026-12-01 |

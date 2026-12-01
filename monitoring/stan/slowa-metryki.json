@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-01T05:21+01:00",
+ "czas": "2026-12-01T12:21+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -364,7 +364,7 @@
    "srednie_zaangazowanie": 0,
    "firmy": [],
    "ocena": 65,
-   "zmiana_oceny": 3
+   "zmiana_oceny": 0
   },
   {
    "fraza": "prezent pod choinkę",
@@ -398,15 +398,15 @@
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "prezent na mikołajki",
-    "prezent na mikołajki dla koleżanki z pracy",
     "prezent na mikołajki dla dzieci",
     "prezent na mikołajki dla chłopaka do 50 zł",
-    "prezent na mikołajki dla 11 latka do 50 zł",
     "prezent na mikołajki dla dzieci 8 lat",
-    "prezent na mikołajki dla męża",
     "prezent na mikołajki dla chłopaka",
+    "prezent na mikołajki dla męża",
+    "prezent na mikołajki dla 11 latki",
+    "prezent na mikołajki dla 13 latki",
     "prezent na mikołajki dla nastolatków",
-    "prezent na mikołajki dla 12 latka"
+    "prezent na mikołajki dla 3 latka"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -678,6 +678,32 @@
    "zmiana_oceny": 0
   },
   {
+   "fraza": "wiata drewniana",
+   "grupa": "altany i pergole",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "wiata drewniana",
+    "wiata drewniana jednospadowa",
+    "wiata drewniana na samochód",
+    "wiata drewniana na dwa samochody",
+    "wiata drewniana dwuspadowa",
+    "wiata drewniana do samodzielnego montażu",
+    "wiata drewniana na 2 auta",
+    "wiata drewniana ogrodowa",
+    "wiata drewniana dwuspadowa konstrukcja",
+    "wiata drewniana garażowa"
+   ],
+   "pozycja_w_podpowiedziach": 1,
+   "popyt_0_1": 1.0,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 58,
+   "zmiana_oceny": 24
+  },
+  {
    "fraza": "stolik kawowy drewniany",
    "grupa": "meble i akcesoria",
    "znaczenie_biznesowe": "srednie",
@@ -840,14 +866,14 @@
    "podpowiedzi_google": [
     "pomysł na prezent",
     "pomysł na prezent dla kobiety",
+    "pomysł na prezent dla mężczyzny",
     "pomysł na prezent dla przyjaciółki",
     "pomysł na prezent na dzień nauczyciela",
     "pomysł na prezent dla mamy",
     "pomysł na prezent dla nauczyciela",
     "pomysł na prezent dla 6 latki",
     "pomysł na prezent dla koleżanki",
-    "pomysł na prezent dla 5 latki",
-    "pomysł na prezent dla 10 latki"
+    "pomysł na prezent dla 5 latki"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1114,32 +1140,6 @@
    "zmiana_oceny": 0
   },
   {
-   "fraza": "prezent dla niego",
-   "grupa": "oakywood",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "prezent dla niego",
-    "prezent dla niego na urodziny",
-    "prezent dla niego na swieta",
-    "prezent dla niego na rocznice",
-    "prezent dla niego pod choinke",
-    "prezent dla niego swieta",
-    "prezent dla niego na mikołaja",
-    "prezent dla niego na 50 urodziny",
-    "prezent dla niego na dzien chlopaka",
-    "prezent dla niego na 30 urodziny"
-   ],
-   "pozycja_w_podpowiedziach": 3,
-   "popyt_0_1": 0.88,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 53,
-   "zmiana_oceny": 3
-  },
-  {
    "fraza": "podkładki drewniane",
    "grupa": "meble i akcesoria",
    "znaczenie_biznesowe": "niskie",
@@ -1215,6 +1215,32 @@
    "firmy": [],
    "ocena": 50,
    "zmiana_oceny": 0
+  },
+  {
+   "fraza": "prezent dla niego",
+   "grupa": "oakywood",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "prezent dla niego",
+    "prezent dla niego na urodziny",
+    "prezent dla niego na swieta",
+    "prezent dla niego na rocznice",
+    "prezent dla niego pod choinke",
+    "prezent dla niego swieta",
+    "prezent dla niego na mikołaja",
+    "prezent dla niego na 50 urodziny",
+    "prezent dla niego na dzien chlopaka",
+    "prezent dla niego na 30 urodziny"
+   ],
+   "pozycja_w_podpowiedziach": 4,
+   "popyt_0_1": 0.82,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 50,
+   "zmiana_oceny": -3
   },
   {
    "fraza": "drewniane dekoracje świąteczne",
@@ -1434,14 +1460,14 @@
    "podpowiedzi_google": [
     "koparka",
     "koparka dolores",
-    "koparka łańcuchowa",
     "koparka zabawka",
-    "koparka na pilota",
+    "koparka łańcuchowa",
     "koparka zdalnie sterowana",
+    "koparka na pilota",
+    "koparka bruder",
     "koparka lego",
     "koparka po angielsku",
-    "koparka dla dzieci",
-    "koparka kołowa"
+    "koparka dla dzieci"
    ],
    "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
@@ -1486,32 +1512,6 @@
    "firmy": [],
    "ocena": 36,
    "zmiana_oceny": 0
-  },
-  {
-   "fraza": "wiata drewniana",
-   "grupa": "altany i pergole",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "wiata drewniana",
-    "wiata drewniana jednospadowa",
-    "wiata drewniana na samochód",
-    "wiata drewniana na dwa samochody",
-    "wiata drewniana dwuspadowa",
-    "wiata drewniana do samodzielnego montażu",
-    "wiata drewniana na 2 auta",
-    "wiata drewniana ogrodowa",
-    "wiata drewniana dwuspadowa konstrukcja",
-    "wiata drewniana garażowa"
-   ],
-   "pozycja_w_podpowiedziach": null,
-   "popyt_0_1": 0.46,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 34,
-   "zmiana_oceny": -24
   },
   {
    "fraza": "tarcica",
@@ -2653,10 +2653,6 @@
    "z_frazy": "prezent dla taty majsterkowicza"
   },
   {
-   "fraza": "prezent na mikołajki dla koleżanki z pracy",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
    "fraza": "prezent na mikołajki dla dzieci",
    "z_frazy": "prezent na mikołajki"
   },
@@ -2665,15 +2661,7 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla 11 latka do 50 zł",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
    "fraza": "prezent na mikołajki dla dzieci 8 lat",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla męża",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2681,12 +2669,28 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
+   "fraza": "prezent na mikołajki dla męża",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla 11 latki",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla 13 latki",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
    "fraza": "prezent na mikołajki dla nastolatków",
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla 12 latka",
+   "fraza": "prezent na mikołajki dla 3 latka",
    "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "pomysł na prezent dla mężczyzny",
+   "z_frazy": "pomysł na prezent"
   },
   {
    "fraza": "pomysł na prezent dla przyjaciółki",
@@ -2714,10 +2718,6 @@
   },
   {
    "fraza": "pomysł na prezent dla 5 latki",
-   "z_frazy": "pomysł na prezent"
-  },
-  {
-   "fraza": "pomysł na prezent dla 10 latki",
    "z_frazy": "pomysł na prezent"
   },
   {
@@ -3297,11 +3297,15 @@
    "z_frazy": "koparka"
   },
   {
+   "fraza": "koparka zabawka",
+   "z_frazy": "koparka"
+  },
+  {
    "fraza": "koparka łańcuchowa",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zabawka",
+   "fraza": "koparka zdalnie sterowana",
    "z_frazy": "koparka"
   },
   {
@@ -3309,7 +3313,7 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zdalnie sterowana",
+   "fraza": "koparka bruder",
    "z_frazy": "koparka"
   },
   {
@@ -3322,10 +3326,6 @@
   },
   {
    "fraza": "koparka dla dzieci",
-   "z_frazy": "koparka"
-  },
-  {
-   "fraza": "koparka kołowa",
    "z_frazy": "koparka"
   },
   {
