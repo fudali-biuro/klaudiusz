@@ -1,5 +1,5 @@
 {
- "czas": "2026-11-30T12:21+01:00",
+ "czas": "2026-12-01T05:21+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -38,11 +38,11 @@
     "drewutnia ogrodowa metalowa",
     "drewutnia ogrodowa castorama",
     "drewutnia ogrodowa z palet",
-    "drewutnia ogrodowa z domkiem narzędziowym",
+    "drewutnia ogrodowa zamykana",
     "drewutnia ogrodowa leroy merlin",
+    "drewutnia ogrodowa z domkiem narzędziowym",
     "drewutnia ogrodowa diy",
-    "drewutnia ogrodowa projekt",
-    "drewutnia ogrodowa allegro"
+    "drewutnia ogrodowa projekt"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -115,12 +115,12 @@
     "domek ogrodowy drewniany dla dzieci",
     "domek ogrodowy drewniany castorama",
     "domek ogrodowy drewniany na narzędzia",
-    "domek ogrodowy drewniany olx",
     "domek ogrodowy drewniany leroy merlin",
-    "domek ogrodowy drewniany wyprzedaż",
-    "domek ogrodowy drewniany allegro",
+    "domek ogrodowy drewniany olx",
     "domek ogrodowy drewniany z tarasem",
-    "domek ogrodowy drewniany obi"
+    "domek ogrodowy drewniany allegro",
+    "domek ogrodowy drewniany wyprzedaż",
+    "domek ogrodowy drewniany 3x5"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -143,10 +143,10 @@
     "domek narzędziowy drewniany leroy merlin",
     "domek narzędziowy drewniany z drewutnią",
     "domek narzędziowy drewniany 3x5",
-    "domek narzędziowy drewniany obi",
     "domek narzędziowy drewniany 3x4",
     "domek narzędziowy drewniany allegro",
-    "domek narzędziowy drewniany 3x3"
+    "domek narzędziowy drewniany 3x3",
+    "domek narzędziowy drewniany projekt"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -197,8 +197,8 @@
     "altana drewniana ogrodowa",
     "altana drewniana 3x3 castorama",
     "altana drewniana jednospadowa",
-    "altana drewniana do samodzielnego montażu",
-    "altana drewniana 4x4 olx"
+    "altana drewniana 4x4 olx",
+    "altana drewniana olx"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -222,9 +222,9 @@
     "altana ogrodowa castorama",
     "altana ogrodowa 3x3",
     "altana ogrodowa leroy merlin",
-    "altana ogrodowa oddam za darmo",
     "altana ogrodowa 4x4",
-    "altana ogrodowa 3x4"
+    "altana ogrodowa 3x4",
+    "altana ogrodowa oddam za darmo"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -276,7 +276,7 @@
     "leżak drewniany castorama",
     "leżak drewniany bujany",
     "leżak drewniany allegro",
-    "leżak drewniany leroy merlin"
+    "leżak drewniany olx"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -341,20 +341,46 @@
    "zmiana_oceny": 0
   },
   {
+   "fraza": "prezent z drewna",
+   "grupa": "święta",
+   "znaczenie_biznesowe": "wysokie",
+   "podpowiedzi_google": [
+    "prezent z drewna",
+    "prezent z drewna na urodziny",
+    "prezent z drewna na rocznicę ślubu",
+    "prezent z drewna dla mężczyzny",
+    "prezent z drewna na swieta",
+    "prezent z drewna dla dziewczyny",
+    "prezent z drewna diy",
+    "prezent z drewna ozdoba",
+    "prezent z drewna dla kobiety",
+    "prezent z drewna na 40 urodziny"
+   ],
+   "pozycja_w_podpowiedziach": 1,
+   "popyt_0_1": 1.0,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 65,
+   "zmiana_oceny": 3
+  },
+  {
    "fraza": "prezent pod choinkę",
    "grupa": "święta",
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "prezent pod choinkę",
-    "prezent pod choinkę dla mężczyzny",
     "prezent pod choinkę dla kobiety",
-    "prezent pod choinkę dla mamy",
+    "prezent pod choinkę dla mężczyzny",
     "prezent pod choinkę dla 10 latki",
+    "prezent pod choinkę dla mamy",
     "prezent pod choinkę dla męża",
-    "prezent pod choinkę dla 9 latki",
     "prezent pod choinkę dla 8 latki",
-    "prezent pod choinkę dla 2 latka",
-    "prezent pod choinkę dla 5 latki"
+    "prezent pod choinkę dla 9 latki",
+    "prezent pod choinkę dla taty",
+    "prezent pod choinkę dla rodziców"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -374,13 +400,13 @@
     "prezent na mikołajki",
     "prezent na mikołajki dla koleżanki z pracy",
     "prezent na mikołajki dla dzieci",
+    "prezent na mikołajki dla chłopaka do 50 zł",
+    "prezent na mikołajki dla 11 latka do 50 zł",
     "prezent na mikołajki dla dzieci 8 lat",
+    "prezent na mikołajki dla męża",
     "prezent na mikołajki dla chłopaka",
-    "prezent na mikołajki do przedszkola",
-    "prezent na mikołajki dla 11 latki",
-    "prezent na mikołajki dla dzieci 6 lat",
-    "prezent na mikołajki dla dzieci 5 lat",
-    "prezent na mikołajki dla dzieci 9 lat"
+    "prezent na mikołajki dla nastolatków",
+    "prezent na mikołajki dla 12 latka"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -404,9 +430,9 @@
     "koparko ładowarka otomoto",
     "koparko ładowarka case",
     "koparko ładowarka jcb 3cx",
-    "koparko ładowarka volvo",
     "koparko ładowarka ostrówek",
-    "koparko ładowarka new holland"
+    "koparko ładowarka new holland",
+    "koparko ładowarka sprzedajemy"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -504,13 +530,13 @@
     "biurko drewniane",
     "biurko drewniane z szufladami",
     "biurko drewniane ikea",
-    "biurko drewniane olx",
     "biurko drewniane dla dziecka",
+    "biurko drewniane olx",
     "biurko drewniane vintage",
     "biurko drewniane regulowane",
     "biurko drewniane jysk",
-    "biurko drewniane duze",
-    "biurko drewniane gamingowe"
+    "biurko drewniane gamingowe",
+    "biurko drewniane ciemne"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -574,45 +600,19 @@
    "zmiana_oceny": 0
   },
   {
-   "fraza": "prezent z drewna",
-   "grupa": "święta",
-   "znaczenie_biznesowe": "wysokie",
-   "podpowiedzi_google": [
-    "prezent z drewna",
-    "prezent z drewna na rocznicę ślubu",
-    "prezent z drewna dla mężczyzny",
-    "prezent z drewna dla dziewczyny",
-    "prezent z drewna na urodziny",
-    "prezent z drewna diy",
-    "prezent z drewna ozdoba",
-    "prezent z drewna dla kobiety",
-    "prezent z drewna na 40 urodziny",
-    "prezent z drewna na 5 rocznicę ślubu"
-   ],
-   "pozycja_w_podpowiedziach": 2,
-   "popyt_0_1": 0.94,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 62,
-   "zmiana_oceny": 0
-  },
-  {
    "fraza": "jcb 3cx",
    "grupa": "koparka",
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "jcb 3cx",
     "jcb 3cx olx",
-    "jcb 3cx contractor",
     "jcb 3cx nowa cena",
+    "jcb 3cx contractor",
     "jcb 3cx waga",
     "jcb 3cx compact",
     "jcb 3cx dane techniczne",
-    "jcb 3cx super",
     "jcb 3cx opis przycisków",
+    "jcb 3cx super",
     "jcb 3cx pro"
    ],
    "pozycja_w_podpowiedziach": 2,
@@ -635,11 +635,11 @@
     "domek letniskowy na sprzedaż",
     "domek letniskowy całoroczny 70m2",
     "domek letniskowy 35m2",
-    "domek letniskowy drewniany",
     "domek letniskowy krzyżówka",
-    "domek letniskowy po angielsku",
+    "domek letniskowy drewniany",
     "domek letniskowy sprzedam",
-    "domek letniskowy nad jeziorem"
+    "domek letniskowy nad jeziorem",
+    "domek letniskowy olx"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -662,36 +662,10 @@
     "pergola drewniana castorama",
     "pergola drewniana leroy merlin",
     "pergola drewniana na taras",
-    "pergola drewniana obi",
     "pergola drewniana na winogron",
     "pergola drewniana allegro",
-    "pergola drewniana bricomarche"
-   ],
-   "pozycja_w_podpowiedziach": 1,
-   "popyt_0_1": 1.0,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 58,
-   "zmiana_oceny": 0
-  },
-  {
-   "fraza": "wiata drewniana",
-   "grupa": "altany i pergole",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "wiata drewniana",
-    "wiata drewniana jednospadowa",
-    "wiata drewniana na samochód",
-    "wiata drewniana na dwa samochody",
-    "wiata drewniana dwuspadowa",
-    "wiata drewniana do samodzielnego montażu",
-    "wiata drewniana na dwa auta",
-    "wiata drewniana ogrodowa",
-    "wiata drewniana dwuspadowa konstrukcja",
-    "wiata drewniana dwustanowiskowa"
+    "pergola drewniana bricomarche",
+    "pergola drewniana na wymiar"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -716,8 +690,8 @@
     "stolik kawowy drewniany agata meble",
     "stolik kawowy drewniany jysk",
     "stolik kawowy drewniany z czarnymi nogami",
-    "stolik kawowy drewniany ikea",
-    "stolik kawowy drewniany kwadratowy"
+    "stolik kawowy drewniany kwadratowy",
+    "stolik kawowy drewniany ikea"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -736,8 +710,8 @@
    "podpowiedzi_google": [
     "stołki drewniane",
     "stołki drewniane do kuchni",
-    "stołki drewniane olx",
     "stołki drewniane do salonu",
+    "stołki drewniane olx",
     "stołki drewniane ikea",
     "stołki drewniane składane",
     "stołki drewniane z oparciem",
@@ -761,8 +735,8 @@
    "znaczenie_biznesowe": "srednie",
    "podpowiedzi_google": [
     "deski konstrukcyjne",
-    "deski konstrukcyjne castorama",
     "deski konstrukcyjne c24",
+    "deski konstrukcyjne castorama",
     "deski konstrukcyjne olx",
     "deski konstrukcyjne cena",
     "deski konstrukcyjne leroy merlin",
@@ -786,16 +760,16 @@
    "grupa": "drewno",
    "znaczenie_biznesowe": "srednie",
    "podpowiedzi_google": [
+    "drewno opałowe",
     "drewno opałowe olx",
     "drewno opałowe cena",
     "drewno opałowe podkarpackie tanio",
     "drewno opałowe lublin",
     "drewno opałowe warszawa",
-    "drewno opałowe białystok",
     "drewno opałowe castorama",
+    "drewno opałowe białystok",
     "drewno opałowe poznań",
-    "drewno opałowe rzeszów",
-    "drewno opałowe cały tir"
+    "drewno opałowe rzeszów"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -870,8 +844,8 @@
     "pomysł na prezent na dzień nauczyciela",
     "pomysł na prezent dla mamy",
     "pomysł na prezent dla nauczyciela",
-    "pomysł na prezent dla koleżanki",
     "pomysł na prezent dla 6 latki",
+    "pomysł na prezent dla koleżanki",
     "pomysł na prezent dla 5 latki",
     "pomysł na prezent dla 10 latki"
    ],
@@ -896,8 +870,8 @@
     "olej do drewna na zewnątrz kolory",
     "olej do drewna na zewnątrz ranking",
     "olej do drewna na zewnątrz opinie",
-    "olej do drewna na zewnątrz altax",
     "olej do drewna na zewnątrz leroy merlin",
+    "olej do drewna na zewnątrz altax",
     "olej do drewna na zewnątrz czarny",
     "olej do drewna na zewnątrz mrówka"
    ],
@@ -977,7 +951,7 @@
     "półka na biurko 120 cm",
     "półka na biurko na laptopa",
     "półka na biurko czarna",
-    "półka na biurko jysk"
+    "półka na biurko organizer"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1023,13 +997,13 @@
     "prezent dla taty",
     "prezent dla taty na urodziny",
     "prezent dla taty na święta",
+    "prezent dla taty który wszystko ma",
     "prezent dla taty na 60 urodziny",
     "prezent dla taty na 70 urodziny",
-    "prezent dla taty który wszystko ma",
     "prezent dla taty który nic nie chce",
+    "prezent dla taty na swieta bozego narodzenia",
     "prezent dla taty na 50 urodziny",
-    "prezent dla taty i syna na dzien chlopaka",
-    "prezent dla taty i syna"
+    "prezent dla taty na imieniny"
    ],
    "pozycja_w_podpowiedziach": 4,
    "popyt_0_1": 0.82,
@@ -1048,13 +1022,13 @@
    "podpowiedzi_google": [
     "koparko ładowarka olx",
     "koparko ładowarka olx jcb",
-    "koparko ładowarka olx pomorskie",
     "koparko ładowarka olx ostrówek",
-    "koparko ładowarka olx cat",
     "koparko ładowarka olx mazowieckie",
     "koparko ładowarka olx małopolskie",
+    "koparko ładowarka olx cat",
     "koparko ładowarka olx podkarpackie",
-    "koparko ładowarka olx podlaskie",
+    "koparko ładowarka olx uslugi",
+    "koparko ładowarka olx dolnośląskie",
     "koparko ładowarka olx nowa"
    ],
    "pozycja_w_podpowiedziach": 2,
@@ -1096,8 +1070,8 @@
     "akcesoria drewniane do kuchni",
     "akcesoria drewniane",
     "akcesoria drewniane dla chomika",
-    "akcesoria drewniane do domku dla lalek",
     "akcesoria drewniane do łazienki",
+    "akcesoria drewniane do domku dla lalek",
     "akcesoria drewniane do ogrodu",
     "akcesoria drewniane do mebli",
     "akcesoria drewniane dla lalek",
@@ -1126,8 +1100,8 @@
     "prezent dla mamy po porodzie",
     "prezent dla mamy na 70 urodziny",
     "prezent dla mamy na imieniny",
-    "prezent dla mamy na 50 urodziny",
-    "prezent dla mamy na święta bożego narodzenia"
+    "prezent dla mamy na święta bożego narodzenia",
+    "prezent dla mamy na 50 urodziny"
    ],
    "pozycja_w_podpowiedziach": 3,
    "popyt_0_1": 0.88,
@@ -1138,6 +1112,32 @@
    "firmy": [],
    "ocena": 53,
    "zmiana_oceny": 0
+  },
+  {
+   "fraza": "prezent dla niego",
+   "grupa": "oakywood",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "prezent dla niego",
+    "prezent dla niego na urodziny",
+    "prezent dla niego na swieta",
+    "prezent dla niego na rocznice",
+    "prezent dla niego pod choinke",
+    "prezent dla niego swieta",
+    "prezent dla niego na mikołaja",
+    "prezent dla niego na 50 urodziny",
+    "prezent dla niego na dzien chlopaka",
+    "prezent dla niego na 30 urodziny"
+   ],
+   "pozycja_w_podpowiedziach": 3,
+   "popyt_0_1": 0.88,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 53,
+   "zmiana_oceny": 3
   },
   {
    "fraza": "podkładki drewniane",
@@ -1178,8 +1178,8 @@
     "sauna ogrodowa z jacuzzi",
     "sauna ogrodowa do samodzielnego montażu",
     "sauna ogrodowa z przedsionkiem",
-    "sauna ogrodowa beczka",
-    "sauna ogrodowa 2 osobowa"
+    "sauna ogrodowa 2 osobowa",
+    "sauna ogrodowa beczka"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -1215,32 +1215,6 @@
    "firmy": [],
    "ocena": 50,
    "zmiana_oceny": 0
-  },
-  {
-   "fraza": "prezent dla niego",
-   "grupa": "oakywood",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "prezent dla niego",
-    "prezent dla niego na urodziny",
-    "prezent dla niego na swieta",
-    "prezent dla niego na rocznice",
-    "prezent dla niego na 40 urodziny",
-    "prezent dla niego pod choinke",
-    "prezent dla niego na 50 urodziny",
-    "prezent dla niego na 30 urodziny",
-    "prezent dla niego na dzien chlopaka",
-    "prezent dla niego na rocznicę ślubu"
-   ],
-   "pozycja_w_podpowiedziach": 4,
-   "popyt_0_1": 0.82,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 50,
-   "zmiana_oceny": 3
   },
   {
    "fraza": "drewniane dekoracje świąteczne",
@@ -1359,8 +1333,8 @@
     "nowoczesny domek letniskowy",
     "nowoczesny domek holenderski",
     "nowoczesny domek narzędziowy z drewutnią",
-    "nowoczesny domek",
     "nowoczesny domek holenderski całoroczny",
+    "nowoczesny domek",
     "nowoczesny domek dla dzieci",
     "nowoczesny domek ogrodowy z tarasem",
     "nowoczesny domek gospodarczy"
@@ -1408,8 +1382,8 @@
    "podpowiedzi_google": [
     "koparko ładowarka cena",
     "koparko ładowarka cena nowa",
-    "koparko ładowarka cena za godzine",
     "koparko ładowarka cena kursu",
+    "koparko ładowarka cena za godzine",
     "koparko ładowarka cena za godzine 2025",
     "koparko ładowarka cena usługi",
     "koparko ładowarka cena olx",
@@ -1432,9 +1406,9 @@
    "grupa": "koparka",
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
-    "koparko-ładowarka nowa",
     "koparko-ładowarka nowa cena",
-    "koparko-ładowarka nowa chińska",
+    "koparko-ładowarka nowa",
+    "koparko ładowarka nowa chińska",
     "koparko ładowarka nowa olx",
     "koparko ładowarka nowa jcb",
     "koparko ładowarka nowa otomoto",
@@ -1460,16 +1434,16 @@
    "podpowiedzi_google": [
     "koparka",
     "koparka dolores",
-    "koparka zabawka",
     "koparka łańcuchowa",
+    "koparka zabawka",
     "koparka na pilota",
     "koparka zdalnie sterowana",
     "koparka lego",
-    "koparka kołowa",
     "koparka po angielsku",
-    "koparka łańcuchowa wynajem"
+    "koparka dla dzieci",
+    "koparka kołowa"
    ],
-   "pozycja_w_podpowiedziach": 10,
+   "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
    "liczba_podpowiedzi": 10,
    "wzmianki_konkurencji_24h": 0,
@@ -1514,6 +1488,32 @@
    "zmiana_oceny": 0
   },
   {
+   "fraza": "wiata drewniana",
+   "grupa": "altany i pergole",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "wiata drewniana",
+    "wiata drewniana jednospadowa",
+    "wiata drewniana na samochód",
+    "wiata drewniana na dwa samochody",
+    "wiata drewniana dwuspadowa",
+    "wiata drewniana do samodzielnego montażu",
+    "wiata drewniana na 2 auta",
+    "wiata drewniana ogrodowa",
+    "wiata drewniana dwuspadowa konstrukcja",
+    "wiata drewniana garażowa"
+   ],
+   "pozycja_w_podpowiedziach": null,
+   "popyt_0_1": 0.46,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 34,
+   "zmiana_oceny": -24
+  },
+  {
    "fraza": "tarcica",
    "grupa": "drewno",
    "znaczenie_biznesowe": "srednie",
@@ -1545,10 +1545,10 @@
    "znaczenie_biznesowe": "srednie",
    "podpowiedzi_google": [
     "prezent do 300 zł dla faceta",
-    "prezent do 300 zł",
-    "prezent do 300 zł dla niej",
-    "prezent do 300 zł dla nastolatka",
     "prezent do 300 zł dla kobiety",
+    "prezent do 300 zł",
+    "prezent do 300 zł dla dziewczyny",
+    "prezent do 300 zł dla nastolatka",
     "prezent do 300 zł dla dziecka",
     "prezent do 300 zł dla chłopaka",
     "prezent do 300 zł dla dziewczynki",
@@ -1648,16 +1648,16 @@
    "grupa": "",
    "znaczenie_biznesowe": "",
    "podpowiedzi_google": [
-    "stashed changes",
     "stashed changes meaning",
+    "stashed changes",
     "stashed changes conflicted with hook auto-fixes... rolling back fixes",
     "stashed changes github",
-    "stashed changes github desktop",
     "stashed changes conflicted with hook auto fixes",
     "stashed changes in git",
     "stashed changes apply vs pop",
     "stashed changes updated upstream",
-    "stashed changes restore"
+    "stashed changes restore",
+    "get stashed changes git"
    ],
    "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
@@ -1681,9 +1681,9 @@
     "cat 432f2",
     "cat 432 nowy cena",
     "cat 432e premier",
-    "cat 432 cena",
     "cat 432d dane techniczne",
-    "cat 432e opinie"
+    "cat 432e opinie",
+    "cat 432 cena"
    ],
    "pozycja_w_podpowiedziach": null,
    "popyt_0_1": 0.46,
@@ -1889,6 +1889,10 @@
    "z_frazy": "drewutnia ogrodowa"
   },
   {
+   "fraza": "drewutnia ogrodowa zamykana",
+   "z_frazy": "drewutnia ogrodowa"
+  },
+  {
    "fraza": "drewutnia ogrodowa z domkiem narzędziowym",
    "z_frazy": "drewutnia ogrodowa"
   },
@@ -1949,11 +1953,15 @@
    "z_frazy": "domek ogrodowy drewniany"
   },
   {
+   "fraza": "domek ogrodowy drewniany z tarasem",
+   "z_frazy": "domek ogrodowy drewniany"
+  },
+  {
    "fraza": "domek ogrodowy drewniany wyprzedaż",
    "z_frazy": "domek ogrodowy drewniany"
   },
   {
-   "fraza": "domek ogrodowy drewniany z tarasem",
+   "fraza": "domek ogrodowy drewniany 3x5",
    "z_frazy": "domek ogrodowy drewniany"
   },
   {
@@ -1970,6 +1978,10 @@
   },
   {
    "fraza": "domek narzędziowy drewniany 3x3",
+   "z_frazy": "domek narzędziowy drewniany"
+  },
+  {
+   "fraza": "domek narzędziowy drewniany projekt",
    "z_frazy": "domek narzędziowy drewniany"
   },
   {
@@ -2065,10 +2077,6 @@
    "z_frazy": "domek letniskowy"
   },
   {
-   "fraza": "domek letniskowy po angielsku",
-   "z_frazy": "domek letniskowy"
-  },
-  {
    "fraza": "domek letniskowy sprzedam",
    "z_frazy": "domek letniskowy"
   },
@@ -2101,10 +2109,6 @@
    "z_frazy": "altana drewniana"
   },
   {
-   "fraza": "altana drewniana do samodzielnego montażu",
-   "z_frazy": "altana drewniana"
-  },
-  {
    "fraza": "altana ogrodowa drewniana",
    "z_frazy": "altana ogrodowa"
   },
@@ -2121,15 +2125,15 @@
    "z_frazy": "altana ogrodowa"
   },
   {
-   "fraza": "altana ogrodowa oddam za darmo",
-   "z_frazy": "altana ogrodowa"
-  },
-  {
    "fraza": "altana ogrodowa 4x4",
    "z_frazy": "altana ogrodowa"
   },
   {
    "fraza": "altana ogrodowa 3x4",
+   "z_frazy": "altana ogrodowa"
+  },
+  {
+   "fraza": "altana ogrodowa oddam za darmo",
    "z_frazy": "altana ogrodowa"
   },
   {
@@ -2146,6 +2150,10 @@
   },
   {
    "fraza": "pergola drewniana na winogron",
+   "z_frazy": "pergola drewniana"
+  },
+  {
+   "fraza": "pergola drewniana na wymiar",
    "z_frazy": "pergola drewniana"
   },
   {
@@ -2169,7 +2177,7 @@
    "z_frazy": "wiata drewniana"
   },
   {
-   "fraza": "wiata drewniana na dwa auta",
+   "fraza": "wiata drewniana na 2 auta",
    "z_frazy": "wiata drewniana"
   },
   {
@@ -2181,7 +2189,7 @@
    "z_frazy": "wiata drewniana"
   },
   {
-   "fraza": "wiata drewniana dwustanowiskowa",
+   "fraza": "wiata drewniana garażowa",
    "z_frazy": "wiata drewniana"
   },
   {
@@ -2277,11 +2285,11 @@
    "z_frazy": "akcesoria drewniane"
   },
   {
-   "fraza": "akcesoria drewniane do domku dla lalek",
+   "fraza": "akcesoria drewniane do łazienki",
    "z_frazy": "akcesoria drewniane"
   },
   {
-   "fraza": "akcesoria drewniane do łazienki",
+   "fraza": "akcesoria drewniane do domku dla lalek",
    "z_frazy": "akcesoria drewniane"
   },
   {
@@ -2433,10 +2441,6 @@
    "z_frazy": "drewno opałowe"
   },
   {
-   "fraza": "drewno opałowe cały tir",
-   "z_frazy": "drewno opałowe"
-  },
-  {
    "fraza": "stolarz podkarpacie",
    "z_frazy": "stolarnia podkarpacie"
   },
@@ -2497,12 +2501,16 @@
    "z_frazy": "sauna ogrodowa"
   },
   {
+   "fraza": "sauna ogrodowa 2 osobowa",
+   "z_frazy": "sauna ogrodowa"
+  },
+  {
    "fraza": "sauna ogrodowa beczka",
    "z_frazy": "sauna ogrodowa"
   },
   {
-   "fraza": "sauna ogrodowa 2 osobowa",
-   "z_frazy": "sauna ogrodowa"
+   "fraza": "prezent z drewna na urodziny",
+   "z_frazy": "prezent z drewna"
   },
   {
    "fraza": "prezent z drewna na rocznicę ślubu",
@@ -2513,11 +2521,11 @@
    "z_frazy": "prezent z drewna"
   },
   {
-   "fraza": "prezent z drewna dla dziewczyny",
+   "fraza": "prezent z drewna na swieta",
    "z_frazy": "prezent z drewna"
   },
   {
-   "fraza": "prezent z drewna na urodziny",
+   "fraza": "prezent z drewna dla dziewczyny",
    "z_frazy": "prezent z drewna"
   },
   {
@@ -2530,10 +2538,6 @@
   },
   {
    "fraza": "prezent z drewna na 40 urodziny",
-   "z_frazy": "prezent z drewna"
-  },
-  {
-   "fraza": "prezent z drewna na 5 rocznicę ślubu",
    "z_frazy": "prezent z drewna"
   },
   {
@@ -2577,11 +2581,11 @@
    "z_frazy": "prezent pod choinkę"
   },
   {
-   "fraza": "prezent pod choinkę dla mamy",
+   "fraza": "prezent pod choinkę dla 10 latki",
    "z_frazy": "prezent pod choinkę"
   },
   {
-   "fraza": "prezent pod choinkę dla 10 latki",
+   "fraza": "prezent pod choinkę dla mamy",
    "z_frazy": "prezent pod choinkę"
   },
   {
@@ -2589,19 +2593,19 @@
    "z_frazy": "prezent pod choinkę"
   },
   {
-   "fraza": "prezent pod choinkę dla 9 latki",
-   "z_frazy": "prezent pod choinkę"
-  },
-  {
    "fraza": "prezent pod choinkę dla 8 latki",
    "z_frazy": "prezent pod choinkę"
   },
   {
-   "fraza": "prezent pod choinkę dla 2 latka",
+   "fraza": "prezent pod choinkę dla 9 latki",
    "z_frazy": "prezent pod choinkę"
   },
   {
-   "fraza": "prezent pod choinkę dla 5 latki",
+   "fraza": "prezent pod choinkę dla taty",
+   "z_frazy": "prezent pod choinkę"
+  },
+  {
+   "fraza": "prezent pod choinkę dla rodziców",
    "z_frazy": "prezent pod choinkę"
   },
   {
@@ -2625,15 +2629,15 @@
    "z_frazy": "prezent dla taty"
   },
   {
+   "fraza": "prezent dla taty na swieta bozego narodzenia",
+   "z_frazy": "prezent dla taty"
+  },
+  {
    "fraza": "prezent dla taty na 50 urodziny",
    "z_frazy": "prezent dla taty"
   },
   {
-   "fraza": "prezent dla taty i syna na dzien chlopaka",
-   "z_frazy": "prezent dla taty"
-  },
-  {
-   "fraza": "prezent dla taty i syna",
+   "fraza": "prezent dla taty na imieniny",
    "z_frazy": "prezent dla taty"
   },
   {
@@ -2657,7 +2661,19 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
+   "fraza": "prezent na mikołajki dla chłopaka do 50 zł",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla 11 latka do 50 zł",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
    "fraza": "prezent na mikołajki dla dzieci 8 lat",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla męża",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2665,23 +2681,11 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki do przedszkola",
+   "fraza": "prezent na mikołajki dla nastolatków",
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla 11 latki",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla dzieci 6 lat",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla dzieci 5 lat",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla dzieci 9 lat",
+   "fraza": "prezent na mikołajki dla 12 latka",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -2701,11 +2705,11 @@
    "z_frazy": "pomysł na prezent"
   },
   {
-   "fraza": "pomysł na prezent dla koleżanki",
+   "fraza": "pomysł na prezent dla 6 latki",
    "z_frazy": "pomysł na prezent"
   },
   {
-   "fraza": "pomysł na prezent dla 6 latki",
+   "fraza": "pomysł na prezent dla koleżanki",
    "z_frazy": "pomysł na prezent"
   },
   {
@@ -2745,11 +2749,11 @@
    "z_frazy": "prezent dla mamy"
   },
   {
-   "fraza": "prezent dla mamy na 50 urodziny",
+   "fraza": "prezent dla mamy na święta bożego narodzenia",
    "z_frazy": "prezent dla mamy"
   },
   {
-   "fraza": "prezent dla mamy na święta bożego narodzenia",
+   "fraza": "prezent dla mamy na 50 urodziny",
    "z_frazy": "prezent dla mamy"
   },
   {
@@ -2757,7 +2761,7 @@
    "z_frazy": "prezent do 300 zł"
   },
   {
-   "fraza": "prezent do 300 zł dla niej",
+   "fraza": "prezent do 300 zł dla dziewczyny",
    "z_frazy": "prezent do 300 zł"
   },
   {
@@ -2845,15 +2849,15 @@
    "z_frazy": "koparko ładowarka"
   },
   {
-   "fraza": "koparko ładowarka volvo",
-   "z_frazy": "koparko ładowarka"
-  },
-  {
    "fraza": "koparko ładowarka ostrówek",
    "z_frazy": "koparko ładowarka"
   },
   {
    "fraza": "koparko ładowarka new holland",
+   "z_frazy": "koparko ładowarka"
+  },
+  {
+   "fraza": "koparko ładowarka sprzedajemy",
    "z_frazy": "koparko ładowarka"
   },
   {
@@ -2893,11 +2897,11 @@
    "z_frazy": "koparko ładowarka cena"
   },
   {
-   "fraza": "koparko ładowarka cena za godzine",
+   "fraza": "koparko ładowarka cena kursu",
    "z_frazy": "koparko ładowarka cena"
   },
   {
-   "fraza": "koparko ładowarka cena kursu",
+   "fraza": "koparko ładowarka cena za godzine",
    "z_frazy": "koparko ładowarka cena"
   },
   {
@@ -3025,10 +3029,6 @@
    "z_frazy": "koparko-ładowarka nowa"
   },
   {
-   "fraza": "koparko-ładowarka nowa chińska",
-   "z_frazy": "koparko-ładowarka nowa"
-  },
-  {
    "fraza": "koparko ładowarka ostrówek na sprzedaż",
    "z_frazy": "koparko-ładowarka na sprzedaż"
   },
@@ -3089,11 +3089,11 @@
    "z_frazy": "koparka na sprzedaż"
   },
   {
-   "fraza": "jcb 3cx contractor",
+   "fraza": "jcb 3cx nowa cena",
    "z_frazy": "jcb 3cx"
   },
   {
-   "fraza": "jcb 3cx nowa cena",
+   "fraza": "jcb 3cx contractor",
    "z_frazy": "jcb 3cx"
   },
   {
@@ -3109,11 +3109,11 @@
    "z_frazy": "jcb 3cx"
   },
   {
-   "fraza": "jcb 3cx super",
+   "fraza": "jcb 3cx opis przycisków",
    "z_frazy": "jcb 3cx"
   },
   {
-   "fraza": "jcb 3cx opis przycisków",
+   "fraza": "jcb 3cx super",
    "z_frazy": "jcb 3cx"
   },
   {
@@ -3153,11 +3153,11 @@
    "z_frazy": "koparka jcb"
   },
   {
-   "fraza": "stashed changes",
+   "fraza": "stashed changes meaning",
    "z_frazy": ">>>>>>> Stashed changes"
   },
   {
-   "fraza": "stashed changes meaning",
+   "fraza": "stashed changes",
    "z_frazy": ">>>>>>> Stashed changes"
   },
   {
@@ -3166,10 +3166,6 @@
   },
   {
    "fraza": "stashed changes github",
-   "z_frazy": ">>>>>>> Stashed changes"
-  },
-  {
-   "fraza": "stashed changes github desktop",
    "z_frazy": ">>>>>>> Stashed changes"
   },
   {
@@ -3190,6 +3186,10 @@
   },
   {
    "fraza": "stashed changes restore",
+   "z_frazy": ">>>>>>> Stashed changes"
+  },
+  {
+   "fraza": "get stashed changes git",
    "z_frazy": ">>>>>>> Stashed changes"
   },
   {
@@ -3297,11 +3297,11 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zabawka",
+   "fraza": "koparka łańcuchowa",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka łańcuchowa",
+   "fraza": "koparka zabawka",
    "z_frazy": "koparka"
   },
   {
@@ -3317,15 +3317,15 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka kołowa",
-   "z_frazy": "koparka"
-  },
-  {
    "fraza": "koparka po angielsku",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka łańcuchowa wynajem",
+   "fraza": "koparka dla dzieci",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka kołowa",
    "z_frazy": "koparka"
   },
   {
@@ -3353,15 +3353,15 @@
    "z_frazy": "cat 432"
   },
   {
-   "fraza": "cat 432 cena",
-   "z_frazy": "cat 432"
-  },
-  {
    "fraza": "cat 432d dane techniczne",
    "z_frazy": "cat 432"
   },
   {
    "fraza": "cat 432e opinie",
+   "z_frazy": "cat 432"
+  },
+  {
+   "fraza": "cat 432 cena",
    "z_frazy": "cat 432"
   },
   {
@@ -3381,11 +3381,11 @@
    "z_frazy": "biurko drewniane"
   },
   {
-   "fraza": "biurko drewniane duze",
+   "fraza": "biurko drewniane gamingowe",
    "z_frazy": "biurko drewniane"
   },
   {
-   "fraza": "biurko drewniane gamingowe",
+   "fraza": "biurko drewniane ciemne",
    "z_frazy": "biurko drewniane"
   },
   {
@@ -3473,6 +3473,10 @@
    "z_frazy": "półka na biurko"
   },
   {
+   "fraza": "półka na biurko organizer",
+   "z_frazy": "półka na biurko"
+  },
+  {
    "fraza": "organizer na biurko drewniany biały",
    "z_frazy": "organizer na biurko drewniany"
   },
@@ -3533,11 +3537,15 @@
    "z_frazy": "prezent dla niego"
   },
   {
-   "fraza": "prezent dla niego na 40 urodziny",
+   "fraza": "prezent dla niego pod choinke",
    "z_frazy": "prezent dla niego"
   },
   {
-   "fraza": "prezent dla niego pod choinke",
+   "fraza": "prezent dla niego swieta",
+   "z_frazy": "prezent dla niego"
+  },
+  {
+   "fraza": "prezent dla niego na mikołaja",
    "z_frazy": "prezent dla niego"
   },
   {
@@ -3545,15 +3553,11 @@
    "z_frazy": "prezent dla niego"
   },
   {
-   "fraza": "prezent dla niego na 30 urodziny",
-   "z_frazy": "prezent dla niego"
-  },
-  {
    "fraza": "prezent dla niego na dzien chlopaka",
    "z_frazy": "prezent dla niego"
   },
   {
-   "fraza": "prezent dla niego na rocznicę ślubu",
+   "fraza": "prezent dla niego na 30 urodziny",
    "z_frazy": "prezent dla niego"
   }
  ]

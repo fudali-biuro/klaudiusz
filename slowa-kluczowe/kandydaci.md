@@ -497,3 +497,19 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | prezent pod choinkę film | prezent pod choinkę | 2026-11-30 |
 | prezent na mikołajki dla 11 latki | prezent na mikołajki | 2026-11-30 |
 | koparko ładowarka volvo | koparko ładowarka | 2026-11-30 |
+| domek ogrodowy drewniany 3x5 | domek ogrodowy drewniany | 2026-12-01 |
+| pergola drewniana na wymiar | pergola drewniana | 2026-12-01 |
+| wiata drewniana na 2 auta | wiata drewniana | 2026-12-01 |
+| prezent z drewna na swieta | prezent z drewna | 2026-12-01 |
+| prezent pod choinkę dla taty | prezent pod choinkę | 2026-12-01 |
+| prezent dla taty na swieta bozego narodzenia | prezent dla taty | 2026-12-01 |
+| prezent dla taty na imieniny | prezent dla taty | 2026-12-01 |
+| prezent na mikołajki dla 11 latka do 50 zł | prezent na mikołajki | 2026-12-01 |
+| prezent na mikołajki dla nastolatków | prezent na mikołajki | 2026-12-01 |
+| prezent na mikołajki dla 12 latka | prezent na mikołajki | 2026-12-01 |
+| prezent do 300 zł dla dziewczyny | prezent do 300 zł | 2026-12-01 |
+| get stashed changes git | >>>>>>> Stashed changes | 2026-12-01 |
+| biurko drewniane ciemne | biurko drewniane | 2026-12-01 |
+| półka na biurko organizer | półka na biurko | 2026-12-01 |
+| prezent dla niego swieta | prezent dla niego | 2026-12-01 |
+| prezent dla niego na mikołaja | prezent dla niego | 2026-12-01 |
