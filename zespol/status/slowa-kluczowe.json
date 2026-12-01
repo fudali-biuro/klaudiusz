@@ -1,12 +1,17 @@
 {
  "id": "slowa-kluczowe",
- "stan": "pracuje",
- "zadanie": "Pomiar gotowy – piszę podsumowanie",
- "postep": null,
- "aktualizacja": "2026-12-01T05:22+01:00",
+ "stan": "gotowe",
+ "zadanie": "Pomiar 5:20 + tygodniowy zasięg (mikołajki 201) gotowe",
+ "postep": 100,
+ "aktualizacja": "2026-12-01T05:26+01:00",
  "makieta": false,
  "prosby": [],
  "dziennik": [
+  {
+   "czas": "2026-12-01T05:26+01:00",
+   "stan": "gotowe",
+   "tekst": "Pomiar 5:20 + tygodniowy zasięg (mikołajki 201) gotowe"
+  },
   {
    "czas": "2026-12-01T05:22+01:00",
    "stan": "pracuje",
@@ -201,11 +206,6 @@
    "czas": "2026-11-26T05:21+01:00",
    "stan": "pracuje",
    "tekst": "Frazy maszyny budowlane (priorytet 1) + pomiar"
-  },
-  {
-   "czas": "2026-11-25T12:22+01:00",
-   "stan": "gotowe",
-   "tekst": "Pomiar 12:20 + podsumowanie dnia gotowe"
   }
  ]
 }
