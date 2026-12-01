@@ -8,7 +8,7 @@ Kampania jest w pliku jako **WSTRZYMANA** (Paused) – nic nie wyda ani złotów
 - Budżet startowy: **70 zł dziennie** (≈2 100 zł/mies.; plan-reklam.md: start 2 000 zł Google Ads). Podnosimy tam, gdzie przychodzą telefony.
 - Strategia: maksymalizacja kliknięć (na start); po 2–3 tyg. i skonfigurowanych konwersjach – maksymalizacja konwersji.
 - 4 grupy reklam: ogólne (14 fraz), chińska/alternatywa (7), Shanmon Fuji 388 (7, strona karty), leasing (5). Dopasowanie: do wyrażenia. 25 słów wykluczających (wynajem, praca, części, OLX, cudze marki…).
-- Reklamy: 15 nagłówków + 4 opisy (tylko fakty z ogłoszenia/katalogu: 250 000 zł netto, gwarancja 12 mies., Rzeszów, 6w1, teleskop 5,5 m). Cudze marki NIE występują w tekście reklam; słowa z „jcb” tylko jako porównanie w frazach.
+- Reklamy: 15 nagłówków + 4 opisy (tylko fakty z ogłoszenia/katalogu: 289 975 zł netto, gwarancja 12 mies., Rzeszów, 6w1, teleskop 5,5 m). Cudze marki NIE występują w tekście reklam; słowa z „jcb” tylko jako porównanie w frazach.
 
 ## Co musi zrobić Pablo (≈15 min, tylko on może – konto Google i karta)
 1. Wejdź na https://ads.google.com → zaloguj się kontem firmowym (biuro@) → „Utwórz konto” → przy pytaniu o kampanię wybierz „Przełącz na tryb eksperta” / „Utwórz konto bez kampanii” → kraj Polska, waluta PLN, strefa Europe/Warsaw → dodaj kartę (płatności).

@@ -11,7 +11,7 @@ status: po pracowni, DO AKCEPTACJI PABLO; rat i partnera leasingowego NIE podaje
 Zamiast płacić całą cenę maszyny od razu, możesz ją sfinansować. W ogłoszeniu naszej Shanmon Fuji 388 oferujemy leasing operacyjny i finansowy dla firm oraz kredyty firmowe i prywatne, pomagamy w formalnościach. Konkretne warunki (wpłata, rata, okres) ustala leasingodawca, nie podajemy ich bez oferty.
 
 ## Jak działa leasing koparko-ładowarki dla firm – krok po kroku
-1. **Wybierz maszynę** – np. [nowa koparko-ładowarka Shanmon Fuji 388](/maszyny-budowlane/shanmon-fuji-388/), od ręki w Rzeszowie, 250 000 zł netto (307 500 zł brutto).
+1. **Wybierz maszynę** – np. [nowa koparko-ładowarka Shanmon Fuji 388](/maszyny-budowlane/shanmon-fuji-388/), od ręki w Rzeszowie, 289 975 zł netto (356 669 zł brutto).
 2. **Zapytaj o finansowanie** – zadzwoń lub napisz, przygotujemy zapytanie do firmy leasingowej.
 3. **Złóż wniosek** – firma leasingowa ocenia zdolność firmy na podstawie dokumentów wymaganych przez leasingodawcę.
 4. **Decyzja i umowa** – dostajesz ofertę: wpłata własna, liczba rat, wartość końcowa.

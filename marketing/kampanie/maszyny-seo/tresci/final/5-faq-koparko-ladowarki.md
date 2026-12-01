@@ -7,10 +7,10 @@ status: po pracowni, DO AKCEPTACJI PABLO
 *Kontakt: 791 589 997 (Rzeszów – sprzedaż i serwis) · biuro@fudali.com.pl*
 
 **Ile kosztuje nowa koparko-ładowarka?**
-W ogłoszeniach z listopada 2026 nowe maszyny kosztują od ok. 140 do ponad 460 tys. zł netto, zależnie od marki i klasy. Nasza Shanmon Fuji 388: 250 000 zł netto (307 500 zł brutto). [Zobacz porównanie cen](/maszyny-budowlane/nowa-koparko-ladowarka-cena/).
+W ogłoszeniach z listopada 2026 nowe maszyny kosztują od ok. 140 do ponad 460 tys. zł netto, zależnie od marki i klasy. Nasza Shanmon Fuji 388: 289 975 zł netto (356 669 zł brutto). [Zobacz porównanie cen](/maszyny-budowlane/nowa-koparko-ladowarka-cena/).
 
 **Koparko-ładowarka cena netto czy brutto?**
-Ceny maszyn podaje się zwykle netto (bez 23% VAT). 250 000 zł netto to 307 500 zł brutto.
+Ceny maszyn podaje się zwykle netto (bez 23% VAT). 289 975 zł netto to 356 669 zł brutto.
 
 **Czy chińska koparko-ładowarka jest dobra?**
 To zależy od sprzedawcy: ważne są gwarancja, serwis, części i dokumenty. U nas: gwarancja 12 mies. na silnik, skrzynię i most, całodobowa infolinia serwisowa, serwis z dojazdem w całej Polsce, pomoc w częściach. [Poradnik](/maszyny-budowlane/chinska-koparko-ladowarka-czy-warto/).
@@ -31,7 +31,7 @@ Shanmon Fuji 388: tak, w Rzeszowie; oględziny i jazda próbna po telefonicznym 
 Tak: leasing operacyjny i finansowy dla firm, kredyty firmowe i prywatne, pomagamy w formalnościach. [Leasing krok po kroku](/maszyny-budowlane/leasing-koparko-ladowarki/).
 
 **Czy mogę odliczyć VAT?**
-Cena 250 000 zł to netto; możliwość odliczenia VAT dotyczy czynnych podatników VAT, szczegóły omów z księgowym.
+Cena 289 975 zł to netto; możliwość odliczenia VAT dotyczy czynnych podatników VAT, szczegóły omów z księgowym.
 
 **Jak głęboko kopie ta maszyna?**
 Shanmon Fuji 388 z ogłoszenia: do 5,5 m (4,1 m bez wysuwu ramienia teleskopowego). Dane innych modeli podajemy wg katalogu producenta na stronach modeli.

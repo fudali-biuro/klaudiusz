@@ -16,14 +16,14 @@ JCB 3CX/4CX i Case to uznane maszyny, ale nowe kosztują w ogłoszeniach ok. 290
 <table><caption>Ceny nowych maszyn w ogłoszeniach, listopad 2026, zł netto</caption>
 | Maszyna | Cena netto | Źródło |
 |---|---|---|
-| Shanmon Fuji 388 (FUDALI) | 250 000 | ogłoszenie Otomoto, od ręki, gwarancja 12 mies. |
+| Shanmon Fuji 388 (FUDALI) | 289 975 | ogłoszenie Otomoto, od ręki, gwarancja 12 mies. |
 | Stroer C788T | 220 000 | [Otomoto](https://www.otomoto.pl/oferta/stroer-c788t-stroer-c-788t-koparko-ladowarka-waga-9500kg-moc-silnika125km-ID6GNmND.html), 12 mies. gwarancji standardowo (opcja przedłużenia) |
 | Case 550SV (2026) | 289 900 | [Otomoto, 6.11.2026](https://www.otomoto.pl/maszyny-budowlane/oferta/case-koparko-ladowarka-case-550sv-ID6IaE8A.html) |
 | Case 580SV (2026) | ok. 380 000 | [Otomoto, 6.11.2026](https://www.otomoto.pl/maszyny-budowlane/oferta/case-580-sv-koparko-ladowarka-case-kruszywa-ID6I6P5N.html) |
 | JCB 3CX Plus EH (2026) | 450 000 | [Otomoto, 6.11.2026](https://www.otomoto.pl/maszyny-budowlane/oferta/jcb-3cx-plus-eh-ID6IhtCL.html) |
 | JCB 3CX PRO (2025) | 464 000 | [ogłoszenie firmy](https://www.otomoto.pl/maszyny-budowlane/oferta/jcb-3cx-pro-ID6I6ziC.html) |
 </table>
-Nasza cena jest niższa o 200 000 zł (ok. 44%) od nowego JCB 3CX Plus EH z tego zestawienia i o 39 900 zł (ok. 14%) od Case 550SV. To porównanie cen ofertowych, ceny transakcyjne mogą być niższe.
+Nasza cena jest niższa o ok. 160 000 zł (ok. 36%) od nowego JCB 3CX Plus EH z tego zestawienia i zbliżona do nowego Case 550SV (289 900 zł netto). Stroer C788T jest w ogłoszeniu tańszy (220 000 zł netto). To porównanie cen ofertowych, ceny transakcyjne mogą być niższe.
 Używane JCB 3CX z 2016 r. kosztują w ogłoszeniach od ok. 130 tys. zł (np. 3CX Compact, 129 900 zł). Nowa maszyna z gwarancją to inny produkt niż używana, porównuj to, co porównywalne.
 
 ## Co porównać przed zakupem
