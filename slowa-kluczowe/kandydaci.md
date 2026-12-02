@@ -515,3 +515,5 @@ Wykryte automatycznie (podpowiedzi Google). Dodaj wartościowe do `slowa-kluczow
 | prezent dla niego na mikołaja | prezent dla niego | 2026-12-01 |
 | prezent na mikołajki dla 13 latki | prezent na mikołajki | 2026-12-01 |
 | prezent na mikołajki dla 3 latka | prezent na mikołajki | 2026-12-01 |
+| prezent na mikołajki dla mężczyzny | prezent na mikołajki | 2026-12-02 |
+| prezent na mikołajki dla nastolatka | prezent na mikołajki | 2026-12-02 |

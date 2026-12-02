@@ -1,5 +1,5 @@
 {
- "czas": "2026-12-01T12:21+01:00",
+ "czas": "2026-12-02T05:21+01:00",
  "postow_w_bazie": 14,
  "frazy": [
   {
@@ -372,7 +372,6 @@
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "prezent pod choinkę",
-    "prezent pod choinkę dla kobiety",
     "prezent pod choinkę dla mężczyzny",
     "prezent pod choinkę dla 10 latki",
     "prezent pod choinkę dla mamy",
@@ -380,7 +379,8 @@
     "prezent pod choinkę dla 8 latki",
     "prezent pod choinkę dla 9 latki",
     "prezent pod choinkę dla taty",
-    "prezent pod choinkę dla rodziców"
+    "prezent pod choinkę dla rodziców",
+    "prezent pod choinkę dla 5 latki"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -399,14 +399,14 @@
    "podpowiedzi_google": [
     "prezent na mikołajki",
     "prezent na mikołajki dla dzieci",
+    "prezent na mikołajki dla męża",
+    "prezent na mikołajki dla mężczyzny",
+    "prezent na mikołajki dla kobiety",
     "prezent na mikołajki dla chłopaka do 50 zł",
     "prezent na mikołajki dla dzieci 8 lat",
     "prezent na mikołajki dla chłopaka",
-    "prezent na mikołajki dla męża",
     "prezent na mikołajki dla 11 latki",
-    "prezent na mikołajki dla 13 latki",
-    "prezent na mikołajki dla nastolatków",
-    "prezent na mikołajki dla 3 latka"
+    "prezent na mikołajki dla nastolatka"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -424,7 +424,6 @@
    "znaczenie_biznesowe": "wysokie",
    "podpowiedzi_google": [
     "koparko ładowarka",
-    "koparko ładowarka olx",
     "koparko ładowarka jcb",
     "koparko ładowarka cat",
     "koparko ładowarka otomoto",
@@ -432,7 +431,8 @@
     "koparko ładowarka jcb 3cx",
     "koparko ładowarka ostrówek",
     "koparko ładowarka new holland",
-    "koparko ładowarka sprzedajemy"
+    "koparko ładowarka sprzedajemy",
+    "koparko ładowarka olx"
    ],
    "pozycja_w_podpowiedziach": 1,
    "popyt_0_1": 1.0,
@@ -701,7 +701,7 @@
    "srednie_zaangazowanie": 0,
    "firmy": [],
    "ocena": 58,
-   "zmiana_oceny": 24
+   "zmiana_oceny": 0
   },
   {
    "fraza": "stolik kawowy drewniany",
@@ -1042,32 +1042,6 @@
    "zmiana_oceny": 0
   },
   {
-   "fraza": "koparko ładowarka olx",
-   "grupa": "koparka",
-   "znaczenie_biznesowe": "srednie",
-   "podpowiedzi_google": [
-    "koparko ładowarka olx",
-    "koparko ładowarka olx jcb",
-    "koparko ładowarka olx ostrówek",
-    "koparko ładowarka olx mazowieckie",
-    "koparko ładowarka olx małopolskie",
-    "koparko ładowarka olx cat",
-    "koparko ładowarka olx podkarpackie",
-    "koparko ładowarka olx uslugi",
-    "koparko ładowarka olx dolnośląskie",
-    "koparko ładowarka olx nowa"
-   ],
-   "pozycja_w_podpowiedziach": 2,
-   "popyt_0_1": 0.94,
-   "liczba_podpowiedzi": 10,
-   "wzmianki_konkurencji_24h": 0,
-   "wzmianki_konkurencji_7d": 0,
-   "srednie_zaangazowanie": 0,
-   "firmy": [],
-   "ocena": 55,
-   "zmiana_oceny": 0
-  },
-  {
    "fraza": "prezent dla taty majsterkowicza",
    "grupa": "święta",
    "znaczenie_biznesowe": "wysokie",
@@ -1240,7 +1214,7 @@
    "srednie_zaangazowanie": 0,
    "firmy": [],
    "ocena": 50,
-   "zmiana_oceny": -3
+   "zmiana_oceny": 0
   },
   {
    "fraza": "drewniane dekoracje świąteczne",
@@ -1460,16 +1434,16 @@
    "podpowiedzi_google": [
     "koparka",
     "koparka dolores",
-    "koparka zabawka",
     "koparka łańcuchowa",
-    "koparka zdalnie sterowana",
-    "koparka na pilota",
-    "koparka bruder",
+    "koparka zabawka",
     "koparka lego",
+    "koparka na pilota",
+    "koparka zdalnie sterowana",
     "koparka po angielsku",
-    "koparka dla dzieci"
+    "koparka dla dzieci",
+    "koparka kołowa"
    ],
-   "pozycja_w_podpowiedziach": null,
+   "pozycja_w_podpowiedziach": 10,
    "popyt_0_1": 0.46,
    "liczba_podpowiedzi": 10,
    "wzmianki_konkurencji_24h": 0,
@@ -1616,6 +1590,32 @@
    "firmy": [],
    "ocena": 34,
    "zmiana_oceny": 0
+  },
+  {
+   "fraza": "koparko ładowarka olx",
+   "grupa": "koparka",
+   "znaczenie_biznesowe": "srednie",
+   "podpowiedzi_google": [
+    "koparko ładowarka olx",
+    "koparko ładowarka olx jcb",
+    "koparko ładowarka olx ostrówek",
+    "koparko ładowarka olx mazowieckie",
+    "koparko ładowarka olx małopolskie",
+    "koparko ładowarka olx cat",
+    "koparko ładowarka olx podkarpackie",
+    "koparko ładowarka olx uslugi",
+    "koparko ładowarka olx dolnośląskie",
+    "koparko ładowarka olx nowa"
+   ],
+   "pozycja_w_podpowiedziach": 10,
+   "popyt_0_1": 0.46,
+   "liczba_podpowiedzi": 10,
+   "wzmianki_konkurencji_24h": 0,
+   "wzmianki_konkurencji_7d": 0,
+   "srednie_zaangazowanie": 0,
+   "firmy": [],
+   "ocena": 34,
+   "zmiana_oceny": -21
   },
   {
    "fraza": "koparka jcb",
@@ -2609,6 +2609,10 @@
    "z_frazy": "prezent pod choinkę"
   },
   {
+   "fraza": "prezent pod choinkę dla 5 latki",
+   "z_frazy": "prezent pod choinkę"
+  },
+  {
    "fraza": "prezent dla taty na urodziny",
    "z_frazy": "prezent dla taty"
   },
@@ -2657,6 +2661,14 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
+   "fraza": "prezent na mikołajki dla męża",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
+   "fraza": "prezent na mikołajki dla mężczyzny",
+   "z_frazy": "prezent na mikołajki"
+  },
+  {
    "fraza": "prezent na mikołajki dla chłopaka do 50 zł",
    "z_frazy": "prezent na mikołajki"
   },
@@ -2669,23 +2681,11 @@
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla męża",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
    "fraza": "prezent na mikołajki dla 11 latki",
    "z_frazy": "prezent na mikołajki"
   },
   {
-   "fraza": "prezent na mikołajki dla 13 latki",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla nastolatków",
-   "z_frazy": "prezent na mikołajki"
-  },
-  {
-   "fraza": "prezent na mikołajki dla 3 latka",
+   "fraza": "prezent na mikołajki dla nastolatka",
    "z_frazy": "prezent na mikołajki"
   },
   {
@@ -3297,15 +3297,15 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zabawka",
-   "z_frazy": "koparka"
-  },
-  {
    "fraza": "koparka łańcuchowa",
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka zdalnie sterowana",
+   "fraza": "koparka zabawka",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka lego",
    "z_frazy": "koparka"
   },
   {
@@ -3313,11 +3313,7 @@
    "z_frazy": "koparka"
   },
   {
-   "fraza": "koparka bruder",
-   "z_frazy": "koparka"
-  },
-  {
-   "fraza": "koparka lego",
+   "fraza": "koparka zdalnie sterowana",
    "z_frazy": "koparka"
   },
   {
@@ -3326,6 +3322,10 @@
   },
   {
    "fraza": "koparka dla dzieci",
+   "z_frazy": "koparka"
+  },
+  {
+   "fraza": "koparka kołowa",
    "z_frazy": "koparka"
   },
   {
