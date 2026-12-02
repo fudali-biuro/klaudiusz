@@ -137,3 +137,4 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
     Kategoria 85 „Przydatne produkty” → **„Akcesoria do mebli ogrodowych”** (`/kategorie/akcesoria-do-mebli-ogrodowych/`);
     stojak na drewno kominkowe przeniesiony do Drewutni. Dotyczy też postów, ogłoszeń i opisów (Ola, Marek, Greta).
 - Wygląd w Google ma być estetyczny: ikonka strony (F + liść), nazwa „FUDALI”, aktualne opisy stron (bez domków, altan na sprzedaż i drewna opałowego).
+- **Technika strony (02.12.2026):** WooCommerce „Domyślna lokalizacja klienta” musi być „Adres sklepu” – „Geolokalizacja (z obsługą cache)” dokleja `?v=…` i przekierowuje każdą stronę (307), przez co Google nie indeksuje poprawnie.
