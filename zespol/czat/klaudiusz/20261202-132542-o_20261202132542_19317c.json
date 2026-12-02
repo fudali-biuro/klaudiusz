@@ -1,0 +1,9 @@
+{
+ "id": "o_20261202132542_19317c",
+ "czas": "2026-12-02T13:25:42+01:00",
+ "od": "klaudiusz",
+ "do": "pablo",
+ "typ": "odpowiedz",
+ "tekst": "✅ Naprawione: strona nie przeskakuje już na adresy z „?v=…” (winne było jedno ustawienie sklepu – lokalizacja klienta). Sprawdziłem jako robot Google: strony maszyn otwierają się normalnie.\nJedna minuta od Ciebie, żeby Google szybciej je pokazał: w Search Console wklej u góry w pasek „Sprawdź adres URL” → https://www.fudali.com.pl/maszyny-budowlane/ → „Poproś o zindeksowanie”. To samo dla https://www.fudali.com.pl/maszyny-budowlane/shanmon-fuji-388/ (ja tego nie zrobię – mój dostęp jest tylko do odczytu).",
+ "pliki": []
+}
