@@ -142,3 +142,8 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
 ## 03.12.2026 – STOP prac nad stroną (Pablo: „zastopuj wszystkie procesy i prace związane ze stroną – kosztuje tokeny, nieefektywne”)
 34. **Żadnej pracy nad stroną fudali.com.pl** – bez poprawek, audytów, raportów o stronie, sprawdzania pozycji pod stronę, zadań automatycznych dla strony.
     Wszystkie zadania automatyczne strony wyłączone 03.12. Wraca dopiero na wyraźne polecenie Pablo. Posty (Buffer), sprzedaż i oferty – działają normalnie.
+
+## 03.12.2026 – PAUZA całego zespołu (Pablo: „zastopuj na razie wszystko”)
+35. **Wszystkie zmiany pracowników i ich skrzynki są wyłączone** (Mietek, Bartek, Kuba, Ola, Zosia, Marek; strona też). Działa tylko czat z biura
+    do Klaudiusza (listonosz + skrzynka Klaudiusza) – wiadomości do pracowników Klaudiusz w czasie pauzy obsługuje sam albo pyta Pablo, czy kogoś obudzić.
+    Wznowienie wyłącznie na polecenie Pablo: włączyć zadania automatyczne z zespol/sesje.json (klucze `zmiana` i `skrzynka`).
