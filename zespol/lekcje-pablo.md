@@ -138,3 +138,7 @@ Ten plik zbiera wszystko, czego Pablo oczekuje. Każdy pracownik czyta go przed 
     stojak na drewno kominkowe przeniesiony do Drewutni. Dotyczy też postów, ogłoszeń i opisów (Ola, Marek, Greta).
 - Wygląd w Google ma być estetyczny: ikonka strony (F + liść), nazwa „FUDALI”, aktualne opisy stron (bez domków, altan na sprzedaż i drewna opałowego).
 - **Technika strony (02.12.2026):** WooCommerce „Domyślna lokalizacja klienta” musi być „Adres sklepu” – „Geolokalizacja (z obsługą cache)” dokleja `?v=…` i przekierowuje każdą stronę (307), przez co Google nie indeksuje poprawnie.
+
+## 03.12.2026 – STOP prac nad stroną (Pablo: „zastopuj wszystkie procesy i prace związane ze stroną – kosztuje tokeny, nieefektywne”)
+34. **Żadnej pracy nad stroną fudali.com.pl** – bez poprawek, audytów, raportów o stronie, sprawdzania pozycji pod stronę, zadań automatycznych dla strony.
+    Wszystkie zadania automatyczne strony wyłączone 03.12. Wraca dopiero na wyraźne polecenie Pablo. Posty (Buffer), sprzedaż i oferty – działają normalnie.

@@ -17,8 +17,3 @@ Procedura: `konkurencja/instrukcja-monitoringu.md`, sekcja **4** (+ 5 zapis, 5a 
 W podsumowaniu dnia: frazy maszyn i mebli – średnia pozycja, wyświetlenia, kliknięcia; uzupełnij kolumnę `pozycja_fudali` w `seo/pozycje/historia.csv`.
 Pusty wynik w pierwszych dniach = normalne (usługa zweryfikowana 26.11). Klucza nigdy nie wypisuj.
 
-## 📊 Poranny raport pozycji dla Pablo (od 3.12.2026 – przejęty od osobnego zadania, które nie miało zapisu)
-Na pierwszej zmianie dnia, po pobraniu danych z Search Console: JEDNA krótka wiadomość do Pablo w czacie
-(`python3 scripts/czat.py napisz slowa-kluczowe "…"`, 3–5 zdań): strony maszyn – wyświetlenia/kliknięcia/pozycja wg Search Console,
-co się zmieniło od wczoraj, 1–3 działania dla strony (dopisz je na wierzch `seo/pozycje/todo-strona.md`).
-Nigdy nie proś Pablo o dostęp do Search Console – jest podłączony. Nie sprawdzaj Google automatem.
