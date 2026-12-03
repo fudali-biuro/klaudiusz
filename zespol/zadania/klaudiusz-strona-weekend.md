@@ -1,7 +1,8 @@
 ---
-nazwa: Weekendowy audyt i poprawki strony fudali.com.pl
-kiedy: sobota (audyt), niedziela (poprawki), poniedziałek 6:00 (raport)
+nazwa: "[WSTRZYMANE 03.12 – STOP Pablo] Weekendowy audyt i poprawki strony"
+kiedy: wezwanie
 ---
+> ⛔ **WSTRZYMANE (Pablo 03.12.2026): żadnej pracy nad stroną.** Zadania automatyczne wyłączone. Nie wykonywać bez nowego polecenia Pablo.
 # Strona w weekend (polecenie Pablo 27.11.2026)
 Pablo nie pracuje w weekend – Klaudiusz pracuje za niego i powoli zużywa dzienny limit WPVibe (~100 wywołań/24 h).
 
