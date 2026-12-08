@@ -1,0 +1,95 @@
+<title>Podpis Gmail FUDALI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work – business stationery
+   IDEA a printed letterhead card: the signature itself is the picture
+   PICTURE the live signature, large, on a paper card, ready to copy
+   COLOUR warm paper ground, walnut ink, brass accent
+   TYPE system sans (what Gmail will show)
+   LAYOUT title, card with signature, copy button, 4 short steps; one column on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#1b1713);--ink:light-dark(#2b211a,#efe7dc);--card:light-dark(#ffffff,#2a231d);--line:light-dark(#e2d9cb,#3d342c);--acc:#b08a4a;--muted:light-dark(#6d6258,#b6a99a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;margin:0}
+.band{max-width:860px;margin:0 auto;padding-block:clamp(28px,5vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(18px,4vw,36px);overflow-x:auto;box-shadow:0 1px 0 var(--line)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0 28px}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 22px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 50%,transparent);outline-offset:2px}
+#msg{color:var(--muted);font-size:15px}
+ol{padding-left:22px;margin:0}
+ol li{margin:6px 0}
+h2{font-size:20px;margin:0 0 10px}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+</style>
+
+<div class="band">
+  <h1>Podpis Gmail – FUDALI</h1>
+  <p class="lead">Kliknij „Kopiuj podpis”, a potem wklej go w ustawieniach Gmaila.</p>
+
+  <div class="card" id="sig-card">
+<table id="sig" cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#2b211a;border-collapse:collapse">
+  <tr><td colspan="2" style="font-size:14px;color:#2b211a;padding:0 0 14px 0">Pozdrawiam,</td></tr>
+  <tr>
+    <td style="width:4px;background:#b08a4a;padding:0">&nbsp;</td>
+    <td style="padding:0 0 0 16px;vertical-align:top">
+      <div style="font-size:18px;font-weight:bold;color:#2b211a;line-height:1.2">Robert Fudali</div>
+      <div style="font-size:12px;letter-spacing:4px;font-weight:bold;color:#b08a4a;padding-top:4px">FUDALI</div>
+      <div style="font-size:12px;color:#6d6258;padding-bottom:10px">Nowoczesne stolarstwo · maszyny budowlane</div>
+      <div style="font-size:13px;line-height:1.7;color:#2b211a">
+        tel. <a href="tel:+48667666370" style="color:#2b211a;text-decoration:none">+48 667 666 370</a><br>
+        <a href="mailto:biuro@fudali.com.pl" style="color:#2b211a;text-decoration:none">biuro@fudali.com.pl</a> · <a href="https://www.fudali.com.pl" style="color:#b08a4a;text-decoration:none;font-weight:bold">www.fudali.com.pl</a><br>
+        św. M. Kolbego 26, 36-060 Głogów Małopolski<br>
+        <span style="color:#6d6258">NIP 813 206 54 37</span>
+      </div>
+      <div style="font-size:12px;padding-top:10px">
+        <a href="https://www.instagram.com/fudalinowoczesnestolarstwo/" style="color:#b08a4a;text-decoration:none;font-weight:bold">Instagram</a>
+        <span style="color:#c9bca8">&nbsp;|&nbsp;</span>
+        <a href="https://www.facebook.com/profile.php?id=100032073863807&amp;locale=pl_PL" style="color:#b08a4a;text-decoration:none;font-weight:bold">Facebook</a>
+        <span style="color:#c9bca8">&nbsp;|&nbsp;</span>
+        <a href="https://www.tiktok.com/@fudalistolarstwo" style="color:#b08a4a;text-decoration:none;font-weight:bold">TikTok</a>
+        <span style="color:#c9bca8">&nbsp;|&nbsp;</span>
+        <a href="https://pl.pinterest.com/FudaliNowoczesneStolarstwo/" style="color:#b08a4a;text-decoration:none;font-weight:bold">Pinterest</a>
+      </div>
+    </td>
+  </tr>
+</table>
+  </div>
+
+  <div class="row">
+    <button id="copy">Kopiuj podpis</button>
+    <button id="select" class="ghost">Zaznacz podpis</button>
+    <span id="msg" role="status"></span>
+  </div>
+
+  <h2>Jak wstawić w Gmailu (na komputerze)</h2>
+  <ol>
+    <li>Kliknij „Kopiuj podpis” (albo „Zaznacz podpis” i Ctrl+C).</li>
+    <li>W Gmailu: koło zębate → „Zobacz wszystkie ustawienia”.</li>
+    <li>Karta „Ogólne” → sekcja „Podpis” → „Utwórz nowy” → wklej Ctrl+V.</li>
+    <li>Ustaw go jako domyślny dla nowych wiadomości i odpowiedzi → „Zapisz zmiany” na dole strony.</li>
+  </ol>
+  <p class="note">Podpis jest bez obrazków, więc wygląda tak samo w każdej poczcie i na telefonie.</p>
+</div>
+
+<script>
+{
+  const sig=document.getElementById('sig'), msg=document.getElementById('msg');
+  const say=t=>{msg.textContent=t};
+  const selectSig=()=>{const r=document.createRange();r.selectNode(sig);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  document.getElementById('select').addEventListener('click',()=>{selectSig();say('Zaznaczone – naciśnij Ctrl+C.')});
+  document.getElementById('copy').addEventListener('click',async()=>{
+    try{
+      const html=sig.outerHTML, text=sig.innerText;
+      await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})]);
+      say('Skopiowane – wklej w Gmailu (Ctrl+V).');
+    }catch(e){
+      selectSig();
+      try{document.execCommand('copy');say('Skopiowane – wklej w Gmailu (Ctrl+V).')}catch(_){say('Zaznaczone – naciśnij Ctrl+C.')}
+    }
+  });
+}
+</script>
