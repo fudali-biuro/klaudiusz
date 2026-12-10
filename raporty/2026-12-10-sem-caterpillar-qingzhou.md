@@ -64,3 +64,8 @@ Pytanie Pablo: jak wygląda SEM, jak działa gwarancja producenta (części, ser
 - Kanał SEM w sieci Cat (dystrybutor): https://aesl.com.pk/sem-2/ , https://www.gmmco.in/sem
 - Bergerat Monnoyeur – dealer Cat w PL: https://www.oferteo.pl/bergerat-monnoyeur-sp-z-o-o/firma/132778
 - Ogłoszenia SEM w Europie: https://machineryline.info/-/wheel-loaders/SEM/Europe--c180tm3835cgrp1
+
+## 6. Stan 10.12.2026 (wieczór)
+- Formularz zapytania SEM dla Europy **nie działa**: lista krajów jest pusta, a do tego trzeba przepisać kod z obrazka. Nie dało się go wysłać. Na stronie kontaktowej jest tylko adres fabryki w Qingzhou, bez e-maila.
+- Claire (Shanmon) odpisała: jej firma jest „dostawcą SEM” i zajmuje się eksportem; czego nie ma na stanie, to sprowadzi i sprzeda przez swoją firmę. To opis **pośrednika eksportowego (droga B)**, a nie autoryzowanego dealera. Nie odpowiada na pytania o gwarancję w UE, Stage V/CE ani zgodę Caterpillara na sprzedaż w UE.
+- Pablo dostał pytania uzupełniające do Claire (EN, do wklejenia). Decyzja o zakupie SEM dopiero po pisemnych odpowiedziach z dokumentami: autoryzacja SEM, certyfikat Stage V, deklaracja CE, warunki gwarancji w PL.
